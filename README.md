@@ -6,10 +6,10 @@
 
 **Guoxi Huang · Aston University**
 
-![Methods and systems: 204](https://img.shields.io/badge/Methods_%26_systems-204-286b7a?style=flat-square)
+![Methods and systems: 220](https://img.shields.io/badge/Methods_%26_systems-220-286b7a?style=flat-square)
 ![Datasets, simulators and benchmarks: 37](https://img.shields.io/badge/Resources-37-587ca4?style=flat-square)
 ![Detailed evidence profiles: 31](https://img.shields.io/badge/Evidence_profiles-31-a37535?style=flat-square)
-![Coverage through 23 October 2026](https://img.shields.io/badge/Coverage-23_Oct_2026-555c70?style=flat-square)
+![Coverage through 23 October 2026, with a revision update on 23 November 2026](https://img.shields.io/badge/Coverage-23_Oct_2026_%2B_23_Nov_update-555c70?style=flat-square)
 
 [**Project website**](https://edhuang1.github.io/xr-survey/) · [**Read the preprint**](https://www.preprints.org/manuscript/202610.2630) · [**Full catalogue**](https://edhuang1.github.io/xr-survey/#collection) · [**Evidence supplement**](https://edhuang1.github.io/xr-survey/evidence/) · [**Bibliography**](docs/paper/references.bib)
 
@@ -19,7 +19,7 @@
 
 Visual generative models create objects, spatial scenes, time-varying 3D content, and action-conditioned observations. This survey follows those outputs into **specific XR operations**: viewing, editing, retaining an accepted change, and responding to tracked input. It connects the representation a model produces to the components and evidence an XR application needs.
 
-This repository accompanies *Visual Generative AI for Extended Reality: A Survey*. It provides a searchable project website, a structured catalogue, source-linked evidence records, and a [public reading copy of the preprint](https://edhuang1.github.io/xr-survey/paper/visual-generative-ai-xr-survey.pdf). Manuscript source files and submission packages remain outside the public repository. Targeted literature retrieval extends through **23 October 2026**.
+This repository accompanies *Visual Generative AI for Extended Reality: A Survey*. It provides a searchable project website, a structured catalogue, source-linked evidence records, and a [public reading copy of the preprint](https://edhuang1.github.io/xr-survey/paper/visual-generative-ai-xr-survey.pdf). Manuscript source files and submission packages remain outside the public repository. Targeted literature retrieval extends through **23 October 2026**, with a revision update on **23 November 2026**.
 
 The website opens with eight official video demonstrations, an interactive spatial representation sandbox, and 12 attributed research figures in a single switchable showcase. A searchable catalogue follows. Method taxonomy, review framework, evaluation questions, resources, and citation information expand on demand. Videos load when visible, pause offscreen, and respect reduced-motion preferences. Video files remain on their official project hosts; only credited posters and metadata are stored here.
 
@@ -42,13 +42,13 @@ The bottom-right visitor counter is transparent until selected (for example, wit
 
 | Catalogue | Entries | What it covers |
 | :--- | ---: | :--- |
-| Visual assets | **52** | Geometry, appearance, multiview generation, materials, parts, and mesh structure |
+| Visual assets | **68** | Geometry, appearance, multiview generation, materials, parts, mesh structure, articulated objects, and human avatars |
 | Spatial scenes | **49** | Layouts, scene assembly, geometry expansion, panoramas, spatial memory, and editing |
 | Temporal generation and world models | **72** | Video generation, dynamic 3D, action-conditioned observations, and memory |
 | XR systems | **31** | Spatial authoring, object creation, collaboration, behavior authoring, and presentation |
 | Datasets, simulators, and benchmarks | **37** | Training resources, interactive environments, and evaluation protocols |
 
-The four method and system catalogues contain **204 entries**; the resource catalogue contains **37 additional entries**. The publication-year analysis counts 203 papers after excluding the Genie 3 blog. Counts describe this review's catalogue. The 31 detailed capability profiles form a separately selected subset.
+The four method and system catalogues contain **220 entries**; the resource catalogue contains **37 additional entries**. The publication-year analysis counts 219 papers after excluding the Genie 3 blog. Counts describe this review's catalogue. The 31 detailed capability profiles form a separately selected subset.
 
 ## Review framework
 
@@ -74,7 +74,7 @@ The figure is a navigation map. The [full catalogue](docs/data/catalogue.json) c
 
 ## Visual assets
 
-**52 methods** span learned geometry, optimization through image priors, view synthesis, feed-forward reconstruction, native 3D generation, textures, materials, parts, and explicit mesh structure.
+**68 methods** span learned geometry, optimization through image priors, view synthesis, feed-forward reconstruction, native 3D generation, textures, materials, parts, explicit mesh structure, articulated objects, and human avatars.
 
 | Representative method | Mechanism / representation | Delivered output | Source |
 | :--- | :--- | :--- | :--- |

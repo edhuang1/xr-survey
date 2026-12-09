@@ -9,7 +9,7 @@
       "affiliation": "School of Computer Science and Digital Technologies, Aston University, Birmingham, B4 7ET, United Kingdom"
     }
   ],
-  "abstract": "Visual generative models create objects, spatial scenes, time-varying 3D content, and action-conditioned observations for extended reality (XR). Putting these outputs to use requires knowing which viewing, editing, and state-changing operations they support and which system components provide them. This critical narrative review catalogues 220 methods and systems and traces generated outputs into specific XR operations. Four comparison axes organize methods by content unit, generative mechanism, representation, and operating stage, while shared mathematical definitions clarify conditioning and update rules. For a purposively selected subset of 31 methods and systems, an evidence map records the evidence type and evaluation target on eight capability dimensions. Combining these profiles with source-specific quantitative comparisons and deployment studies reveals which components, configurations, and measured endpoints back each capability claim. Building on paradigm-level comparisons, this analysis distinguishes the evidence needed to generate editable structure, preserve an accepted modification, and respond to tracked input. Visual recall and modification retention require different references, while generation throughput and input-to-display latency describe different parts of the response path. A worked selection example traces task requirements across candidate configurations and their supporting evidence to reach a justified choice. We derive task-specific selection criteria and propose matched evaluations of binocular viewing, preview replacement, persistent changes, response scheduling, and physical-space alignment. The survey homepage is available at \\urlhttps://edhuang1.github.io/xr-survey/.",
+  "abstract": "Visual generative models create objects, spatial scenes, time-varying 3D content, and action-conditioned observations for extended reality (XR). Putting these outputs to use requires knowing which viewing, editing, and state-changing operations they support and which system components provide them. This critical narrative review catalogues 220 methods and systems and traces generated outputs into specific XR operations. Four comparison axes organize methods by content unit, generative mechanism, representation, and operating stage, while shared mathematical definitions clarify conditioning and update rules. For a purposively selected subset of 31 methods and systems, an evidence map records the evidence type and evaluation target on eight capability dimensions. Combining these profiles with source-specific quantitative comparisons and deployment studies reveals which components, configurations, and measured endpoints back each capability claim. Building on paradigm-level comparisons, this analysis distinguishes the evidence needed to generate editable structure, preserve an accepted modification, and respond to tracked input. Visual recall and modification retention require different references, while generation throughput and input-to-display latency describe different parts of the response path. A worked selection example traces task requirements across candidate configurations and their supporting evidence to reach a justified choice. We derive task-specific selection criteria and propose matched evaluations of binocular viewing, preview replacement, persistent changes, response scheduling, and physical-space alignment. The survey homepage is available at https://edhuang1.github.io/xr-survey/.",
   "keywords": [
     "Visual generative models",
     "Extended reality",
@@ -20,7 +20,7 @@
   ],
   "review_type": "Critical narrative review",
   "retrieval_cutoff": "23 October 2026 and a targeted revision update on 23 November 2026",
-  "release_date": "2026-12-08",
+  "release_date": "2026-12-09",
   "counts": {
     "methods_and_systems": 220,
     "resources": 37,
@@ -223,7 +223,7 @@
   "source_files": [
     {
       "path": "manuscript/main.tex",
-      "sha256": "d393ec45621e942195b8949584777bbc2563943103a3f3c3e7770c7101978b7a"
+      "sha256": "4d8cdf816b476b0bbf496f653263f30b0bb6b309892211a501a393191bac9ed5"
     },
     {
       "path": "manuscript/references.bib",
@@ -235,7 +235,7 @@
     },
     {
       "path": "manuscript/evidence-supplement/manifest.json",
-      "sha256": "097fab2fe25c038bce2c36815f2a3022e557a145a5279fae3043800f37b65b44"
+      "sha256": "e3dfb8bf1e3f99f4f1e05fa2dd4b41401328caeabffcc762ba1a033cb90aaf58"
     },
     {
       "path": "manuscript/evidence-supplement/catalogue-papers-by-year.csv",
