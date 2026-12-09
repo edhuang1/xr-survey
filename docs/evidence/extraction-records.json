@@ -42,13 +42,13 @@
       "capabilities": {
         "spatial": {
           "code": "D",
-          "note": "展示多视点形状、法线和重光照；未将CLIP检索分数计作空间精度",
+          "note": "Multiview shape, normal maps, and relighting are demonstrated; CLIP retrieval scores are not treated as spatial accuracy.",
           "source": "https://arxiv.org/html/2209.14988",
           "anchor": "§4"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2209.14988",
           "anchor": "§3.2–5"
         },
@@ -60,19 +60,19 @@
         },
         "control": {
           "code": "E",
-          "note": "文本匹配由CLIP R-Precision评估；不是精确空间约束",
+          "note": "Text matching is evaluated using CLIP R-Precision; this does not assess precise spatial constraints.",
           "source": "https://arxiv.org/html/2209.14988",
           "anchor": "§4 Table 1"
         },
         "interaction": {
-          "code": "NR",
-          "note": "所查章节未定位运行时动作交互测试",
-          "source": "https://arxiv.org/html/2209.14988",
-          "anchor": "§3.2–5"
+          "code": "D",
+          "note": "The official project page embeds exported meshes in a web viewer with user-controlled orbit (static inspection of the page script). This is viewer navigation of a prepared asset; the paper reports no interaction test.",
+          "source": "https://dreamfusion3d.github.io/",
+          "anchor": "Mesh exports; assets/js/scripts.js (model-viewer, camera-controls)"
         },
         "export": {
           "code": "D",
-          "note": "官网给出marching-cubes网格导出",
+          "note": "The official website provides marching-cubes mesh export.",
           "source": "https://dreamfusion3d.github.io/",
           "anchor": "Mesh exports"
         },
@@ -84,7 +84,7 @@
         },
         "xr": {
           "code": "NR",
-          "note": "所查章节未定位头显部署或XR用户实验",
+          "note": "No headset deployment or XR user experiment was located in the inspected sections. Second pass: the project-page viewer sets an AR viewing attribute for the exported meshes; it is not described in the paper or page text and was not verified on a device, so it is not counted as a documented XR implementation.",
           "source": "https://arxiv.org/html/2209.14988",
           "anchor": "§3.2–5"
         }
@@ -142,13 +142,13 @@
       "capabilities": {
         "spatial": {
           "code": "D",
-          "note": "展示形状与纹理比较；本表不把综合视觉偏好升级为几何准确率",
+          "note": "Shape and texture comparisons are demonstrated; this table does not reinterpret overall visual preference as geometric accuracy.",
           "source": "https://arxiv.org/html/2211.10440",
           "anchor": "§5 Figures 3–5"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2211.10440",
           "anchor": "§4–6"
         },
@@ -160,31 +160,31 @@
         },
         "control": {
           "code": "D",
-          "note": "支持改写prompt再优化、图像条件等编辑",
+          "note": "Editing includes re-optimization after prompt changes and image conditioning.",
           "source": "https://research.nvidia.com/labs/cosmos-lab/magic3d/",
           "anchor": "Editing Capabilities"
         },
         "interaction": {
-          "code": "NR",
-          "note": "所查章节未定位运行时动作交互测试",
-          "source": "https://arxiv.org/html/2211.10440",
-          "anchor": "§4–6"
+          "code": "D",
+          "note": "The official project page embeds generated meshes in web viewers with user-controlled orbit (static inspection). This is viewer navigation of a prepared asset; prompt-based re-optimization is indexed under control. No interaction test in the paper.",
+          "source": "https://research.nvidia.com/labs/cosmos-lab/magic3d/",
+          "anchor": "High-Resolution 3D Meshes (model-viewer, camera-controls)"
         },
         "export": {
           "code": "D",
-          "note": "官方页面提供纹理网格下载",
+          "note": "The official page provides textured-mesh downloads.",
           "source": "https://research.nvidia.com/labs/cosmos-lab/magic3d/",
           "anchor": "High-Resolution 3D Meshes"
         },
         "runtime": {
           "code": "E",
-          "note": "粗/细优化合计40分钟，8张A100；是生成耗时，不是显示FPS",
+          "note": "Coarse and fine optimization total 40 minutes on 8 A100 GPUs; this is generation time, not display FPS.",
           "source": "https://arxiv.org/html/2211.10440",
           "anchor": "§5 Speed evaluation"
         },
         "xr": {
           "code": "NR",
-          "note": "所查章节未定位头显部署或XR用户实验",
+          "note": "No headset deployment or XR user experiment was located in the inspected sections. Second pass: the project-page viewers carry an AR viewing attribute; undocumented in the paper and unverified on a device, so not counted as a documented XR implementation.",
           "source": "https://arxiv.org/html/2211.10440",
           "anchor": "§4–6"
         }
@@ -237,13 +237,13 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "表示重建用CD、F-score、法线图误差验证几何；限重建协议",
+          "note": "Representation reconstruction evaluates geometry using CD, F-score, and normal-map error; the evidence is limited to the reconstruction protocol.",
           "source": "https://arxiv.org/html/2412.01506v1",
           "anchor": "§4.1"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2412.01506v1",
           "anchor": "§3.2–4.4"
         },
@@ -254,14 +254,14 @@
           "anchor": "§3.2–4.4"
         },
         "control": {
-          "code": "D",
-          "note": "展示区域删除、添加、替换及资产变体",
+          "code": "E",
+          "note": "Prompt adherence is evaluated with CLIP scores for text- and image-conditioned generation against baselines, and with a 104-participant preference study. Region deletion, addition and replacement and asset variations are additionally demonstrated; these edits have no targeted metric.",
           "source": "https://arxiv.org/html/2412.01506v1",
-          "anchor": "§4.4 Figure 7"
+          "anchor": "Section 4.2, Table 2; Appendix C; Section 4.4, Figure 7"
         },
         "interaction": {
           "code": "NR",
-          "note": "所查章节未定位运行时动作交互测试",
+          "note": "No runtime action-interaction test was located in the inspected sections. Second pass: tuning-free region-editing sequences are shown (Section 4.4); offline editing is indexed under control in this matrix, not as interaction during use.",
           "source": "https://arxiv.org/html/2412.01506v1",
           "anchor": "§3.2–4.4"
         },
@@ -272,14 +272,14 @@
           "anchor": "README minimal example, lines 164–176; trellis/utils/postprocessing_utils.py, to_glb, lines 399–453"
         },
         "runtime": {
-          "code": "NR",
-          "note": "所查章节未定位可核对生成/渲染/交互耗时",
-          "source": "https://arxiv.org/html/2412.01506v1",
-          "anchor": "§3.2–4.4"
+          "code": "C",
+          "note": "The CVPR 2025 version states generation in about 10 seconds (Figure 1 caption); the sentence is absent from arXiv v1, which reports no timing table, breakdown or comparison. An isolated author-reported figure.",
+          "source": "https://doi.org/10.1109/cvpr52734.2025.02000",
+          "anchor": "CVPR 2025 paper, Figure 1 caption; arXiv v1 Section 4 and Appendix A.2 (no timing)"
         },
         "xr": {
           "code": "NR",
-          "note": "所查章节未定位头显部署或XR用户实验",
+          "note": "No headset deployment or XR user experiment was located in the inspected sections.",
           "source": "https://arxiv.org/html/2412.01506v1",
           "anchor": "§3.2–4.4"
         }
@@ -332,33 +332,33 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "ShapeVAE用体积/表面IoU测重建，生成形状用跨模态相似度",
+          "note": "ShapeVAE reconstruction is measured using volume/surface IoU; generated shapes are assessed using cross-modal similarity.",
           "source": "https://arxiv.org/html/2501.12202v1",
           "anchor": "§5.1 Tables 1–2"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2501.12202v1",
           "anchor": "§2,4,5,6"
         },
         "temporal": {
           "code": "D",
-          "note": "Studio用骨架、蒙皮和动作重定向展示动画；非生成器原生4D",
+          "note": "Studio demonstrates animation using skeletons, skinning, and motion retargeting; this is not native 4D generation by the generator.",
           "source": "https://arxiv.org/html/2501.12202v1",
           "anchor": "§6.3"
         },
         "control": {
           "code": "E",
-          "note": "图像条件匹配有自动指标和用户评估",
+          "note": "Image-condition matching is assessed using automatic metrics and user evaluation.",
           "source": "https://arxiv.org/html/2501.12202v1",
           "anchor": "§5.3"
         },
         "interaction": {
-          "code": "NR",
-          "note": "所查章节未定位运行时动作交互测试",
-          "source": "https://arxiv.org/html/2501.12202v1",
-          "anchor": "§2,4,5,6"
+          "code": "D",
+          "note": "The official Gradio application embeds each generated mesh in a web viewer with user-controlled orbit (static code inspection). Viewer navigation of a prepared asset; Studio manipulation and animation are claimed without an interaction study.",
+          "source": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2/blob/f8db63096c8282cb27354314d896feba5ba6ff8a/gradio_app.py#L103-L133",
+          "anchor": "gradio_app.py: build_model_viewer_html, lines 103-133; assets/modelviewer-template.html"
         },
         "export": {
           "code": "D",
@@ -368,13 +368,13 @@
         },
         "runtime": {
           "code": "NR",
-          "note": "所查章节未定位可核对生成/渲染/交互耗时",
+          "note": "No verifiable generation, rendering, or interaction timings were located in the inspected sections.",
           "source": "https://arxiv.org/html/2501.12202v1",
           "anchor": "§2,4,5,6"
         },
         "xr": {
           "code": "NR",
-          "note": "所查章节未定位头显部署或XR用户实验",
+          "note": "No headset deployment or XR user experiment was located in the inspected sections.",
           "source": "https://arxiv.org/html/2501.12202v1",
           "anchor": "§2,4,5,6"
         }
@@ -417,13 +417,13 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "重建用Mesh Distance/CD/F-score及法线误差；生成用对齐和人评",
+          "note": "Reconstruction is evaluated using Mesh Distance, CD, F-score, and normal error; generation is assessed using alignment and human evaluation.",
           "source": "https://arxiv.org/html/2512.14692v1",
           "anchor": "§4.1–4.2"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2512.14692v1",
           "anchor": "§1,3,4; Appendix A,D"
         },
@@ -435,13 +435,13 @@
         },
         "control": {
           "code": "D",
-          "note": "可给定几何和参考图独立生成PBR材质",
+          "note": "PBR materials can be generated independently given geometry and a reference image.",
           "source": "https://arxiv.org/html/2512.14692v1",
           "anchor": "§4.3"
         },
         "interaction": {
           "code": "NR",
-          "note": "所查章节未定位运行时动作交互测试",
+          "note": "No runtime action-interaction test was located in the inspected sections.",
           "source": "https://arxiv.org/html/2512.14692v1",
           "anchor": "§1,3,4; Appendix A,D"
         },
@@ -459,7 +459,7 @@
         },
         "xr": {
           "code": "NR",
-          "note": "所查章节未定位头显部署或XR用户实验",
+          "note": "No headset deployment or XR user experiment was located in the inspected sections.",
           "source": "https://arxiv.org/html/2512.14692v1",
           "anchor": "§1,3,4; Appendix A,D"
         }
@@ -517,13 +517,13 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "形状CD/F-score和部件重叠IoU有专项测评",
+          "note": "Shape CD/F-score and part-overlap IoU receive targeted evaluation.",
           "source": "https://arxiv.org/html/2506.05573",
           "anchor": "§4 Evaluation Metrics"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2506.05573",
           "anchor": "§3.4–4.2"
         },
@@ -535,15 +535,15 @@
         },
         "control": {
           "code": "D",
-          "note": "部件数设置控制输出分解粒度",
+          "note": "The part-count setting controls the granularity of the output decomposition.",
           "source": "https://arxiv.org/html/2506.05573",
           "anchor": "§3.4, §4"
         },
         "interaction": {
-          "code": "I",
-          "note": "独立网格允许分别变换是表示层推断；未验证关节/物理交互",
+          "code": "C",
+          "note": "The paper states that the part-wise latents allow parts to be independently edited, removed or added. No editing, selection or manipulation result was located; joint-based or physical interaction is not addressed.",
           "source": "https://arxiv.org/html/2506.05573",
-          "anchor": "§4 Evaluation Metrics"
+          "anchor": "Section 1"
         },
         "export": {
           "code": "D",
@@ -553,13 +553,13 @@
         },
         "runtime": {
           "code": "E",
-          "note": "4部件对象平均34秒，单H20；是生成耗时",
+          "note": "A 4-part object takes 34 seconds on average on a single H20; this is generation time.",
           "source": "https://arxiv.org/html/2506.05573",
           "anchor": "§4 Evaluation Metrics, Table 1"
         },
         "xr": {
           "code": "NR",
-          "note": "所查章节未定位头显部署或XR用户实验",
+          "note": "No headset deployment or XR user experiment was located in the inspected sections.",
           "source": "https://arxiv.org/html/2506.05573",
           "anchor": "§3.4–4.2"
         }
@@ -618,13 +618,13 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "§4.2含3D结构/完整度用户评分；并非真实几何误差",
+          "note": "Section 4.2 includes user ratings of 3D structure/completeness; these are not errors against real geometry.",
           "source": "https://arxiv.org/html/2303.11989",
           "anchor": "§4.2, Table 1"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2303.11989",
           "anchor": "§4.2,4.4–4.5,5"
         },
@@ -642,13 +642,13 @@
         },
         "interaction": {
           "code": "D",
-          "note": "官方网页可鼠标浏览网格；此证据限相机导航，非对象操作",
+          "note": "The official webpage supports mouse-based mesh exploration; this evidence is limited to camera navigation, not object manipulation.",
           "source": "https://lukashoel.github.io/text-to-room/",
           "anchor": "Interactive 3D Mesh Viewer"
         },
         "export": {
           "code": "D",
-          "note": "输出纹理网格，官方提供完整场景网格下载",
+          "note": "Textured meshes are produced, and the official project provides downloads of complete scene meshes.",
           "source": "https://lukashoel.github.io/text-to-room/",
           "anchor": "Download meshes; Interactive 3D Mesh Viewer"
         },
@@ -660,7 +660,7 @@
         },
         "xr": {
           "code": "C",
-          "note": "作者以AR/VR内容制作为用途；所查章节未定位头显实验",
+          "note": "The authors identify AR/VR content creation as an application; no headset experiment was located in the inspected sections.",
           "source": "https://arxiv.org/html/2303.11989",
           "anchor": "§1 Introduction"
         }
@@ -718,49 +718,49 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "评估相机误差、重投影/深度误差及SfM重建比例",
+          "note": "Camera error, reprojection/depth error, and the SfM reconstruction ratio are evaluated.",
           "source": "https://arxiv.org/html/2302.01133",
           "anchor": "§4.1–4.3"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2302.01133",
           "anchor": "§4.1–4.3,5; Appendix A"
         },
         "temporal": {
           "code": "E",
-          "note": "解码器优化消融与重投影误差针对相机运动下帧间一致性；非动态对象",
+          "note": "Decoder-optimization ablations and reprojection error address inter-frame consistency under camera motion, not dynamic objects.",
           "source": "https://arxiv.org/html/2302.01133",
           "anchor": "§4.2–4.3"
         },
         "control": {
           "code": "E",
-          "note": "给定相机运动的恢复误差有专项评估；文本另以CLIP衡量",
+          "note": "Recovery error for the prescribed camera motion receives targeted evaluation; text is assessed separately using CLIP.",
           "source": "https://arxiv.org/html/2302.01133",
           "anchor": "§4.1–4.3"
         },
         "interaction": {
           "code": "NR",
-          "note": "所查章节未定位运行时动作交互测试",
+          "note": "No runtime action-interaction test was located in the inspected sections.",
           "source": "https://arxiv.org/html/2302.01133",
           "anchor": "§4.1–4.3,5; Appendix A"
         },
         "export": {
           "code": "I",
-          "note": "统一网格与Poisson处理支持潜在交付；项目展示不等于已核实导出",
+          "note": "A unified mesh and Poisson processing support a potential delivery route; project demonstrations do not constitute verified export.",
           "source": "https://scenescape.github.io/",
           "anchor": "3D scene visualization"
         },
         "runtime": {
           "code": "E",
-          "note": "50帧约2.5小时、Tesla V100；附录分阶段耗时不可当显示FPS",
+          "note": "50 frames take approximately 2.5 hours on a Tesla V100; the stage timings in the appendix cannot be treated as display FPS.",
           "source": "https://arxiv.org/html/2302.01133",
           "anchor": "Appendix A, Table 3"
         },
         "xr": {
           "code": "NR",
-          "note": "所查章节未定位头显部署或XR用户实验",
+          "note": "No headset deployment or XR user experiment was located in the inspected sections.",
           "source": "https://arxiv.org/html/2302.01133",
           "anchor": "§4.1–4.3,5; Appendix A"
         }
@@ -808,13 +808,13 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "深度误差、相机误差和SfM重建比例；含600帧环形轨迹验证",
+          "note": "Depth error, camera error, and the SfM reconstruction ratio are evaluated, including validation with a 600-frame circular trajectory.",
           "source": "https://arxiv.org/html/2302.01330",
           "anchor": "§V-B,V-E"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2302.01330",
           "anchor": "§V-B,V-E,V-F,VI"
         },
@@ -826,19 +826,19 @@
         },
         "control": {
           "code": "D",
-          "note": "场景/风格潜变量可变化并沿给定相机路径渲染；非精确布局约束",
+          "note": "Scene/style latent variables can be varied, and rendering follows a prescribed camera path; these are not precise layout constraints.",
           "source": "https://scene-dreamer.github.io/",
           "anchor": "Framework; style interpolation"
         },
         "interaction": {
-          "code": "NR",
-          "note": "官方展示预设相机路径；所查材料未定位用户输入驱动的在线交互",
-          "source": "https://scene-dreamer.github.io/",
-          "anchor": "Unbounded 3D scene generation demos"
+          "code": "C",
+          "note": "The source states that the camera can move freely in the generated scene. Demonstrations use predefined fly-through trajectories rendered at about 2 s per frame; no user-driven navigation was located.",
+          "source": "https://arxiv.org/html/2302.01330v3",
+          "anchor": "Figure 2 caption; Section IV-C; Section V-F"
         },
         "export": {
           "code": "NR",
-          "note": "所查章节未定位导出管线",
+          "note": "No export pipeline was located in the inspected sections.",
           "source": "https://arxiv.org/html/2302.01330",
           "anchor": "§V-B,V-E,V-F,VI"
         },
@@ -850,7 +850,7 @@
         },
         "xr": {
           "code": "NR",
-          "note": "所查章节未定位头显部署或XR用户实验",
+          "note": "No headset deployment or XR user experiment was located in the inspected sections. Second pass: the introduction motivates 3D creation tools with a general reference to the metaverse; this field-level motivation is not counted as an XR claim about the method.",
           "source": "https://arxiv.org/html/2302.01330",
           "anchor": "§V-B,V-E,V-F,VI"
         }
@@ -903,13 +903,13 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "布局人评涉及空间边界、碰撞、可达性和真实感；非几何重建误差",
+          "note": "Human layout evaluation considers spatial boundaries, collisions, reachability, and realism; these are not geometric reconstruction errors.",
           "source": "https://arxiv.org/html/2312.09067v2",
           "anchor": "§4.3"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2312.09067v2",
           "anchor": "§3–5; Appendix A.1"
         },
@@ -921,19 +921,19 @@
         },
         "control": {
           "code": "E",
-          "note": "文本遵循通过CLIP、人评和空间约束消融评估",
+          "note": "Text adherence is evaluated using CLIP, human evaluation, and spatial-constraint ablations.",
           "source": "https://arxiv.org/html/2312.09067v2",
           "anchor": "§4.1–4.3"
         },
         "interaction": {
           "code": "E",
-          "note": "NoveltyTHOR智能体导航评估Success/SPL；不代表头显或对象操纵",
+          "note": "NoveltyTHOR agent navigation is evaluated using Success/SPL; this does not establish headset use or object manipulation. Clarified target: object-navigation agents are fine-tuned in generated scenes and Success/SPL are measured on separate artist-designed NoveltyTHOR scenes. The measured endpoint is transfer of agent training, not interaction measured inside the generated scenes.",
           "source": "https://arxiv.org/html/2312.09067v2",
           "anchor": "§5, Table 2"
         },
         "export": {
           "code": "D",
-          "note": "导入AI2-THOR的网格、可见性点和碰撞体构成模拟器场景",
+          "note": "Meshes, visibility points, and colliders imported into AI2-THOR form a simulator scene.",
           "source": "https://arxiv.org/html/2312.09067v2",
           "anchor": "§3"
         },
@@ -945,7 +945,7 @@
         },
         "xr": {
           "code": "NR",
-          "note": "所查章节未定位头显部署或XR用户实验",
+          "note": "No headset deployment or XR user experiment was located in the inspected sections.",
           "source": "https://arxiv.org/html/2312.09067v2",
           "anchor": "§3–5; Appendix A.1"
         }
@@ -998,13 +998,13 @@
       "capabilities": {
         "spatial": {
           "code": "D",
-          "note": "分层三维几何和可探索结果有展示；所读量化表主要为二维图像指标",
+          "note": "Hierarchical 3D geometry and explorable results are demonstrated; the inspected quantitative tables mainly report 2D image metrics.",
           "source": "https://arxiv.org/html/2507.21809v1",
           "anchor": "§2.4,3.2–3.4"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2507.21809v1",
           "anchor": "§2.4–2.6; §3.2–3.4"
         },
@@ -1016,31 +1016,31 @@
         },
         "control": {
           "code": "E",
-          "note": "文本/图像对齐以CLIP相关指标评估；不等于精确三维布局控制",
+          "note": "Text/image alignment is evaluated using CLIP-related metrics; this is not equivalent to precise 3D layout control.",
           "source": "https://arxiv.org/html/2507.21809v1",
           "anchor": "§3.2–3.3, Tables 3–4"
         },
         "interaction": {
           "code": "D",
-          "note": "展示独立对象平移、旋转、缩放；未定位专项可用性或延迟评估",
+          "note": "Translation, rotation, and scaling of independent objects are demonstrated; targeted usability or latency evaluation was not located.",
           "source": "https://arxiv.org/html/2507.21809v1",
           "anchor": "§3.4"
         },
         "export": {
           "code": "D",
-          "note": "文本描述网格格式与Unity/Unreal集成管线",
+          "note": "The text describes mesh formats and Unity/Unreal integration pipelines.",
           "source": "https://arxiv.org/html/2507.21809v1",
           "anchor": "§3.4"
         },
         "runtime": {
-          "code": "NR",
-          "note": "列出TensorRT、缓存和多GPU等优化；所查章节未定位可复核耗时/FPS协议",
+          "code": "C",
+          "note": "Real-time performance is claimed through TensorRT engines, selective caching and multi-GPU inference. Only storage reductions are quantified; no timing figure, profile or comparison was located.",
           "source": "https://arxiv.org/html/2507.21809v1",
-          "anchor": "§2.6"
+          "anchor": "Section 2.6 (System Efficiency Optimization)"
         },
         "xr": {
           "code": "C",
-          "note": "作者称适配Vision Pro/Quest；所查范围未定位设备测评协议",
+          "note": "The authors state compatibility with Vision Pro/Quest; a device-evaluation protocol was not located within the inspected scope.",
           "source": "https://arxiv.org/html/2507.21809v1",
           "anchor": "§3.4"
         }
@@ -1083,49 +1083,49 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "Table 5单图生成式重建以MVS伪真值评估Precision/Recall/F1/AUC；非全部世界生成几何真值",
+          "note": "Table 5 evaluates single-image generative reconstruction using MVS pseudo-ground truth and Precision/Recall/F1/AUC; this is not geometric ground truth for all world generation.",
           "source": "https://arxiv.org/html/2604.14268v1",
           "anchor": "§8.1.3, Table 5"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位双目成对一致性或头显双目测评",
+          "note": "No evaluation of paired-eye consistency or binocular viewing in a headset was located in the inspected sections.",
           "source": "https://arxiv.org/html/2604.14268v1",
           "anchor": "§1–2,7.2,8.1.3,8.1.5"
         },
         "temporal": {
           "code": "D",
-          "note": "关键帧记忆支持连续相机扩展；此处是静态世界保持，非动态物体演化",
+          "note": "Keyframe memory supports continuous camera-based expansion; this concerns preservation of a static world, not the evolution of dynamic objects.",
           "source": "https://arxiv.org/html/2604.14268v1",
           "anchor": "§2 overview; §5 WorldStereo 2.0"
         },
         "control": {
           "code": "E",
-          "note": "WorldStereo 2.0相机轨迹用RotErr/TransErr/ATE专项评估；限组件协议",
+          "note": "WorldStereo 2.0 camera trajectories receive targeted evaluation using RotErr/TransErr/ATE; the evidence is limited to the component protocol.",
           "source": "https://arxiv.org/html/2604.14268v1",
           "anchor": "§8.1.3, Table 6"
         },
         "interaction": {
           "code": "D",
-          "note": "虚拟智能体导航/楼梯碰撞代理演示；未定位输入到反馈延迟测量",
+          "note": "Virtual-agent navigation and stair collision-proxy demonstrations are provided; input-to-feedback latency measurement was not located.",
           "source": "https://arxiv.org/html/2604.14268v1",
           "anchor": "§8.1.5, Figure 22"
         },
         "export": {
-          "code": "I",
-          "note": "已有GS与碰撞代理网格；所查范围未核实通用文件导出或外部引擎接口",
-          "source": "https://arxiv.org/html/2604.14268v1",
-          "anchor": "§7.2 Mesh Extraction; §8.1.5"
+          "code": "D",
+          "note": "The official world-generation pipeline documents export of the Gaussian scene as .ply and compressed .spz and of a TSDF-fused mesh. Documentation read; export not executed and engine import not validated.",
+          "source": "https://github.com/Tencent-Hunyuan/HY-World-2.0",
+          "anchor": "hyworld2/worldgen/README.md (export flags), repository state of 2026-08-12; paper Section 7"
         },
         "runtime": {
           "code": "E",
-          "note": "Table 10为H20上的离线分阶段生成耗时；卡数未确认，不等于渲染FPS",
+          "note": "Table 10 reports offline generation times by stage on H20 hardware; the GPU count is unconfirmed, and these are not rendering FPS.",
           "source": "https://arxiv.org/html/2604.14268v1",
           "anchor": "§1 offline scope; §8.1.5, Table 10"
         },
         "xr": {
           "code": "C",
-          "note": "将VR列为应用方向；所查章节未定位头显设备/用户实验",
+          "note": "VR is listed as an application direction; no headset-device or user experiment was located in the inspected sections.",
           "source": "https://arxiv.org/html/2604.14268v1",
           "anchor": "§1; §8.1.5"
         }
@@ -1159,21 +1159,21 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "人评3D结构；不是度量几何验证",
+          "note": "Human evaluation of 3D structure; not validation of metric geometry.",
           "source": "https://arxiv.org/html/2311.17984v2",
           "anchor": "§4/Table 2"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查部分未定位双目/IPD测评",
+          "note": "No binocular/IPD evaluation located in the inspected material.",
           "source": "https://arxiv.org/html/2311.17984v2",
-          "anchor": "§3–5；补充S1–S2"
+          "anchor": "§3–5; Supplement S1–S2"
         },
         "temporal": {
           "code": "E",
           "note": "Paired motion-quality judgments by 26 evaluators; preference for 4D-fy against MAV3D was 41%, without a significant difference for this criterion. This does not test long-term persistence.",
           "source": "https://arxiv.org/html/2311.17984v2",
-          "anchor": "Section4.1 User study; Table2; Supplement S2"
+          "anchor": "Section 4.1 User study; Table 2; Supplement S2"
         },
         "control": {
           "code": "E",
@@ -1183,15 +1183,15 @@
         },
         "interaction": {
           "code": "NR",
-          "note": "所查部分未定位闭环交互",
+          "note": "No closed-loop interaction located in the inspected material.",
           "source": "https://arxiv.org/html/2311.17984v2",
-          "anchor": "§3–5；补充S1–S2"
+          "anchor": "§3–5; Supplement S1–S2"
         },
         "export": {
-          "code": "NR",
-          "note": "所查部分未定位可用三维资产导出",
+          "code": "D",
+          "note": "The supplement shows meshes extracted with marching cubes, and the official repository ships an OBJ mesh exporter inherited from threestudio. No animated-asset format or engine import is described; export code not executed.",
           "source": "https://arxiv.org/html/2311.17984v2",
-          "anchor": "§3–5；补充S1–S2"
+          "anchor": "Supplement S5, Figure S9; repository launch.py (--export) and mesh exporter"
         },
         "runtime": {
           "code": "E",
@@ -1200,10 +1200,10 @@
           "anchor": "Supplement S1 (Computation; Runtime)"
         },
         "xr": {
-          "code": "NR",
-          "note": "所查部分未定位头显或XR系统验证",
+          "code": "C",
+          "note": "The introduction names augmented and virtual reality among the applications of text-to-4D generation. No device implementation, demonstration or user study was located.",
           "source": "https://arxiv.org/html/2311.17984v2",
-          "anchor": "§3–5；补充S1–S2"
+          "anchor": "Section 1"
         }
       },
       "evidence_note": "用户研究评价普通渲染视频，不能作为XR用户实验。",
@@ -1254,49 +1254,49 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "Video-to-4D用真实新视角评估",
+          "note": "Video-to-4D evaluated using ground-truth novel views.",
           "source": "https://arxiv.org/html/2312.17142v3",
           "anchor": "§4.1/Table 3"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查部分未定位双目/IPD测评",
+          "note": "No binocular/IPD evaluation located in the inspected material.",
           "source": "https://arxiv.org/html/2312.17142v3",
-          "anchor": "§3–5、附录A–D"
+          "anchor": "§3–5, Appendix A–D"
         },
         "temporal": {
           "code": "E",
-          "note": "视频FVD与运动质量人评；细化一致性主要定性",
+          "note": "Video FVD and human evaluation of motion quality; consistency after refinement is assessed mainly qualitatively.",
           "source": "https://arxiv.org/html/2312.17142v3",
-          "anchor": "§4.1/Table 3；Fig.14"
+          "anchor": "§4.1/Table 3; Fig.14"
         },
         "control": {
           "code": "D",
-          "note": "选择驱动视频改变运动",
+          "note": "Selecting a driving video changes the motion.",
           "source": "https://arxiv.org/html/2312.17142v3",
           "anchor": "§4.3/Fig.15"
         },
         "interaction": {
-          "code": "NR",
-          "note": "所查部分未定位闭环交互",
-          "source": "https://arxiv.org/html/2312.17142v3",
-          "anchor": "§3–5、附录A–D"
+          "code": "D",
+          "note": "The official repository offers an optional viewer with a user-controlled camera and a time slider for the generated 4D Gaussians (static code inspection). The paper itself makes no interaction statement.",
+          "source": "https://github.com/jiawei-ren/dreamgaussian4d",
+          "anchor": "README, Step 3 (gui=True); visualizer/visergui.py"
         },
         "export": {
           "code": "D",
-          "note": "纹理网格序列在Blender组合渲染",
+          "note": "Textured mesh sequences composed and rendered in Blender.",
           "source": "https://arxiv.org/html/2312.17142v3",
           "anchor": "§4.3/Fig.1"
         },
         "runtime": {
           "code": "E",
-          "note": "A100：图像到4D优化6.5分钟；含细化10分钟",
+          "note": "A100: image-to-4D optimization takes 6.5 minutes, or 10 minutes including refinement.",
           "source": "https://arxiv.org/html/2312.17142v3",
-          "anchor": "Table 1；§4 Implementation"
+          "anchor": "Table 1; §4 Implementation"
         },
         "xr": {
           "code": "C",
-          "note": "作者列MR应用；未定位头显验证",
+          "note": "The authors list MR applications; headset validation not located.",
           "source": "https://arxiv.org/html/2312.17142v3",
           "anchor": "§5 Broader Impacts"
         }
@@ -1339,49 +1339,49 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "新视角PSNR/SSIM/LPIPS评价3D重建",
+          "note": "Novel-view PSNR/SSIM/LPIPS evaluate 3D reconstruction.",
           "source": "https://arxiv.org/html/2411.04928v1",
           "anchor": "§4.3/Table 1"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查部分未定位双目/IPD测评",
+          "note": "No binocular/IPD evaluation located in the inspected material.",
           "source": "https://arxiv.org/html/2411.04928v1",
           "anchor": "§3–4"
         },
         "temporal": {
           "code": "E",
-          "note": "VBench主体一致性；4D新视角展示",
+          "note": "VBench subject consistency; demonstrations of 4D novel views.",
           "source": "https://arxiv.org/html/2411.04928v1",
-          "anchor": "§4.2/Table 2；§4.4"
+          "anchor": "§4.2/Table 2; §4.4"
         },
         "control": {
           "code": "D",
-          "note": "相机与时间运动解耦展示；非闭环控制",
+          "note": "Decoupled camera and temporal motion demonstrated; not closed-loop control.",
           "source": "https://arxiv.org/html/2411.04928v1",
-          "anchor": "§3.2；§4.2/Fig.4"
+          "anchor": "§3.2; §4.2/Fig.4"
         },
         "interaction": {
           "code": "NR",
-          "note": "所查部分未定位闭环交互",
+          "note": "No closed-loop interaction located in the inspected material.",
           "source": "https://arxiv.org/html/2411.04928v1",
           "anchor": "§3–4"
         },
         "export": {
-          "code": "NR",
-          "note": "已重建GS；所查部分未定位可交付导出或引擎集成",
+          "code": "I",
+          "note": "Scenes are reconstructed as 3D or deformable Gaussian splats. No export format, engine import or handoff is documented; deliverability is inferred from the explicit representation only.",
           "source": "https://arxiv.org/html/2411.04928v1",
-          "anchor": "§3.3–3.4"
+          "anchor": "Sections 3.3-3.4 and 4.1; official repository README"
         },
         "runtime": {
-          "code": "NR",
-          "note": "所查部分未定位运行耗时/延迟测评",
-          "source": "https://arxiv.org/html/2411.04928v1",
-          "anchor": "§3–4"
+          "code": "C",
+          "note": "The official repository reports approximate single figures: about 3 min for a 48-frame video on one A100/A800 and about 6 min for a 145-frame orbit video on one A6000. The paper states only that long video-diffusion inference limits efficiency.",
+          "source": "https://github.com/wenqsun/DimensionX",
+          "anchor": "README: Any Camera Control Video Generation; 145 frame video generation; paper Section 5"
         },
         "xr": {
           "code": "NR",
-          "note": "所查部分未定位头显或XR系统验证",
+          "note": "No headset or XR system validation located in the inspected material.",
           "source": "https://arxiv.org/html/2411.04928v1",
           "anchor": "§3–4"
         }
@@ -1424,51 +1424,51 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "3DGS重建与WorldScore 3D一致性",
+          "note": "3DGS reconstruction and WorldScore 3D consistency.",
           "source": "https://arxiv.org/html/2506.04225v1",
           "anchor": "§5.2–5.3/Tables 2–3"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查部分未定位双目/IPD测评",
+          "note": "No binocular/IPD evaluation located in the inspected material.",
           "source": "https://arxiv.org/html/2506.04225v1",
-          "anchor": "§4–6、附录A"
+          "anchor": "§4–6, Appendix A"
         },
         "temporal": {
           "code": "D",
-          "note": "世界缓存支持长程重复生成；动态物体持续性未定位",
+          "note": "The world cache supports repeated generation over long horizons; dynamic-object persistence not located.",
           "source": "https://arxiv.org/html/2506.04225v1",
           "anchor": "§4.3"
         },
         "control": {
           "code": "E",
-          "note": "WorldScore相机控制评估",
+          "note": "WorldScore evaluation of camera control.",
           "source": "https://arxiv.org/html/2506.04225v1",
           "anchor": "§5.3/Table 3"
         },
         "interaction": {
-          "code": "NR",
-          "note": "所查部分未定位闭环交互",
+          "code": "C",
+          "note": "The paper describes user-navigable, explorable worlds. Camera paths are specified before each offline generation run; no input-driven navigation during use was located.",
           "source": "https://arxiv.org/html/2506.04225v1",
-          "anchor": "§4–6、附录A"
+          "anchor": "Abstract; Section 1; Section 6"
         },
         "export": {
-          "code": "NR",
-          "note": "点云用于后续3DGS重建；所查章节未定位可交付资产导出或引擎集成",
-          "source": "https://arxiv.org/html/2506.04225v1",
-          "anchor": "§5.2/Fig.5"
+          "code": "D",
+          "note": "The official repository documents export of the generated RGB-D video as colored point clouds (PLY), and the paper uses the output directly for 3DGS reconstruction. Engine or headset import is not validated.",
+          "source": "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
+          "anchor": "README: Export Point Cloud; paper Section 5.2, Table 2"
         },
         "runtime": {
-          "code": "NR",
-          "note": "所查部分未定位运行耗时/延迟测评",
-          "source": "https://arxiv.org/html/2506.04225v1",
-          "anchor": "§4–6、附录A"
+          "code": "E",
+          "note": "The official repository reports generation latency for 49 frames at 512x768 as a function of GPU count (1/2/4/8 H20 GPUs: 1925/1018/534/288 s) and peak memory. The paper reports no timing. A configuration comparison of offline generation, not display latency.",
+          "source": "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
+          "anchor": "README: Requirements; Parallel Inference on Multiple GPUs"
         },
         "xr": {
           "code": "C",
-          "note": "摘要列VR需求；未定位头显实现",
+          "note": "The abstract lists VR requirements; a headset implementation not located.",
           "source": "https://arxiv.org/html/2506.04225v1",
-          "anchor": "摘要；§6"
+          "anchor": "Abstract; §6"
         }
       },
       "evidence_note": "WorldScore使用static子集；不要把镜头移动等同动态世界状态。",
@@ -1514,49 +1514,49 @@
       "capabilities": {
         "spatial": {
           "code": "NR",
-          "note": "对象/场景一致性是视频感知代理；所查测评未建立多视角几何或回访空间一致性",
+          "note": "Object/scenario consistency measures are perceptual video proxies; the inspected evaluations do not establish multiview geometry or spatial consistency on revisiting. Second pass: object- and scenario-consistency scores are reported (Tables 1-2), but their definitions are not given in the source; they are retained as perceptual video measures and not counted as spatial agreement.",
           "source": "https://arxiv.org/html/2508.13009v2",
           "anchor": "§5.1/Tables 1–2"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查部分未定位双目/IPD测评",
+          "note": "No binocular/IPD evaluation located in the inspected material.",
           "source": "https://arxiv.org/html/2508.13009v2",
           "anchor": "§4–5"
         },
         "temporal": {
           "code": "E",
-          "note": "597帧序列的时间一致性/运动平滑度",
+          "note": "Temporal consistency/motion smoothness evaluated on 597-frame sequences.",
           "source": "https://arxiv.org/html/2508.13009v2",
           "anchor": "§5.1–5.2"
         },
         "control": {
           "code": "E",
-          "note": "Minecraft键盘/鼠标准确率",
+          "note": "Keyboard/mouse accuracy in Minecraft.",
           "source": "https://arxiv.org/html/2508.13009v2",
           "anchor": "Table 1"
         },
         "interaction": {
           "code": "D",
-          "note": "逐帧键鼠条件和流式反馈；头显闭环未核实",
+          "note": "Frame-level keyboard/mouse conditioning and streaming feedback; a closed loop with a headset has not been verified.",
           "source": "https://arxiv.org/html/2508.13009v2",
           "anchor": "§4.2"
         },
         "export": {
           "code": "NR",
-          "note": "所查部分未定位可用三维资产导出",
+          "note": "No usable 3D asset export located in the inspected material.",
           "source": "https://arxiv.org/html/2508.13009v2",
           "anchor": "§4–5"
         },
         "runtime": {
           "code": "E",
-          "note": "Table 3生成吞吐消融15.49/21.03/25.15 FPS；§1报告单H100，§5.1输出352×640；非输入到反馈延迟",
+          "note": "Table 3 reports generation-throughput ablations of 15.49/21.03/25.15 FPS; Section 1 reports a single H100, and Section 5.1 specifies 352×640 output; these are not input-to-feedback latency measurements.",
           "source": "https://arxiv.org/html/2508.13009v2",
-          "anchor": "§1；§5.1 Dataset；§5.3/Table 3；§6.1"
+          "anchor": "§1; §5.1 Dataset; §5.3/Table 3; §6.1"
         },
         "xr": {
           "code": "NR",
-          "note": "所查部分未定位头显或XR系统验证",
+          "note": "No headset or XR system validation located in the inspected material.",
           "source": "https://arxiv.org/html/2508.13009v2",
           "anchor": "§4–5"
         }
@@ -1594,49 +1594,49 @@
       "capabilities": {
         "spatial": {
           "code": "D",
-          "note": "回访场景与遮挡后重现展示",
+          "note": "Demonstrations of scene revisiting and reappearance after occlusion.",
           "source": "https://arxiv.org/html/2604.08995v1",
           "anchor": "§5.2.2/Fig.11"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查部分未定位双目/IPD测评",
+          "note": "No binocular/IPD evaluation located in the inspected material.",
           "source": "https://arxiv.org/html/2604.08995v1",
           "anchor": "§3–5"
         },
         "temporal": {
           "code": "D",
-          "note": "分钟级记忆展示；未定位一致性量化表",
+          "note": "Minute-scale memory demonstrated; no quantitative consistency table located.",
           "source": "https://arxiv.org/html/2604.08995v1",
           "anchor": "§5.2.1–5.2.2"
         },
         "control": {
           "code": "D",
-          "note": "人物和相机控制定性展示",
+          "note": "Qualitative demonstrations of character and camera control.",
           "source": "https://arxiv.org/html/2604.08995v1",
           "anchor": "§5.2.1/Figs.8–10"
         },
         "interaction": {
           "code": "D",
-          "note": "动作条件流式生成实现",
+          "note": "Implemented action-conditioned streaming generation.",
           "source": "https://arxiv.org/html/2604.08995v1",
           "anchor": "§3.1–3.4"
         },
         "export": {
           "code": "NR",
-          "note": "所查部分未定位可用三维资产导出",
+          "note": "No usable 3D asset export located in the inspected material.",
           "source": "https://arxiv.org/html/2604.08995v1",
           "anchor": "§3–5"
         },
         "runtime": {
           "code": "E",
-          "note": "720p约40 FPS；实验为8+1 GPU异步配置",
+          "note": "Approximately 40 FPS at 720p; experiments use an asynchronous 8+1 GPU configuration.",
           "source": "https://arxiv.org/html/2604.08995v1",
           "anchor": "§5.2.3/Table 1"
         },
         "xr": {
           "code": "C",
-          "note": "引言列XR用途；未定位头显验证",
+          "note": "The introduction lists XR applications; headset validation not located.",
           "source": "https://arxiv.org/html/2604.08995v1",
           "anchor": "§1"
         }
@@ -1679,51 +1679,51 @@
       "capabilities": {
         "spatial": {
           "code": "E",
-          "note": "回访帧MEt3R测评；学习式几何一致性代理，不是度量几何真值",
+          "note": "MEt3R evaluation of revisited frames; a learned geometric-consistency proxy, not metric geometric ground truth.",
           "source": "https://arxiv.org/html/2512.14614v2",
           "anchor": "§4.1/Table 3"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查部分未定位双目/IPD测评",
+          "note": "No binocular/IPD evaluation located in the inspected material.",
           "source": "https://arxiv.org/html/2512.14614v2",
-          "anchor": "§3–5；附录C–E"
+          "anchor": "§3–5; Appendix C–E"
         },
         "temporal": {
           "code": "E",
-          "note": "往返轨迹重访一致性；不是无限时长保证",
+          "note": "Revisit consistency along round-trip trajectories; not a guarantee for unlimited duration.",
           "source": "https://arxiv.org/html/2512.14614v2",
           "anchor": "§4 Evaluation Protocol"
         },
         "control": {
           "code": "E",
-          "note": "相机旋转/平移误差与动作表示消融",
+          "note": "Camera rotation/translation errors and action-representation ablations.",
           "source": "https://arxiv.org/html/2512.14614v2",
           "anchor": "§4/Table 5"
         },
         "interaction": {
           "code": "D",
-          "note": "在线导航；文字事件展示",
+          "note": "Online navigation; text-triggered event demonstrations.",
           "source": "https://arxiv.org/html/2512.14614v2",
-          "anchor": "§3.5；§4.3/Fig.10"
+          "anchor": "§3.5; §4.3/Fig.10"
         },
         "export": {
           "code": "NR",
-          "note": "另接重建器产生点云作为展示；所查章节未定位可交付资产导出或引擎集成",
+          "note": "A separate reconstructor produces point clouds for demonstration; no deliverable asset export or engine integration located in the inspected sections. Second pass: a feed-forward reconstruction model is shown producing point clouds from generated videos (Section 4.3). Under the coding rule, a demonstration with an added reconstructor is not export of the method output.",
           "source": "https://arxiv.org/html/2512.14614v2",
           "anchor": "§4.3/Fig.9"
         },
         "runtime": {
           "code": "E",
-          "note": "720p生成24 FPS，8×H800；吞吐消融，非输入到显示延迟",
+          "note": "720p generation at 24 FPS on 8×H800; throughput ablations, not input-to-display latency.",
           "source": "https://arxiv.org/html/2512.14614v2",
-          "anchor": "§3.5；Table 4"
+          "anchor": "§3.5; Table 4"
         },
         "xr": {
           "code": "NR",
-          "note": "所查部分未定位头显或XR系统验证",
+          "note": "No headset or XR system validation located in the inspected material.",
           "source": "https://arxiv.org/html/2512.14614v2",
-          "anchor": "§3–5；附录C–E"
+          "anchor": "§3–5; Appendix C–E"
         }
       },
       "evidence_note": "v2补充MEt3R及速度消融；头显动作延迟未定位。",
@@ -1774,51 +1774,51 @@
       "capabilities": {
         "spatial": {
           "code": "D",
-          "note": "回访环境展示；无度量几何测评",
+          "note": "Environmental revisiting demonstrated; no metric-geometry evaluation.",
           "source": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
           "anchor": "Environmental consistency over a long horizon"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查部分未定位双目/IPD测评",
+          "note": "No binocular/IPD evaluation located in the inspected material.",
           "source": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
-          "anchor": "Capabilities及Next steps"
+          "anchor": "Capabilities and Next steps"
         },
         "temporal": {
           "code": "D",
-          "note": "分钟级一致性展示",
+          "note": "Minute-scale consistency demonstrated.",
           "source": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
           "anchor": "Environmental consistency over a long horizon"
         },
         "control": {
           "code": "D",
-          "note": "导航和文字改变天气/添加对象示例",
+          "note": "Examples of navigation and text-based weather changes/object addition.",
           "source": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
           "anchor": "Promptable world events"
         },
         "interaction": {
           "code": "D",
-          "note": "公开实时交互录像及SIMA代理示例",
+          "note": "Public recordings of real-time interaction and SIMA agent examples.",
           "source": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
-          "anchor": "Capabilities；Fueling embodied agent research"
+          "anchor": "Capabilities; Fueling embodied agent research"
         },
         "export": {
           "code": "NR",
-          "note": "所查部分未定位可用三维资产导出",
+          "note": "No usable 3D asset export located in the inspected material.",
           "source": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
-          "anchor": "Capabilities及Next steps"
+          "anchor": "Capabilities and Next steps"
         },
         "runtime": {
           "code": "C",
-          "note": "作者报告720p/24 FPS；硬件与端到端延迟未披露",
+          "note": "The authors report 720p/24 FPS; hardware and end-to-end latency are undisclosed.",
           "source": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
-          "anchor": "开篇与Pushing the frontier"
+          "anchor": "Opening and Pushing the frontier"
         },
         "xr": {
           "code": "NR",
-          "note": "所查部分未定位头显或XR系统验证",
+          "note": "No headset or XR system validation located in the inspected material.",
           "source": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
-          "anchor": "Capabilities及Next steps"
+          "anchor": "Capabilities and Next steps"
         }
       },
       "evidence_note": "博文展示支持D；24 FPS仅为作者报告C。",
@@ -1862,21 +1862,21 @@
       "capabilities": {
         "spatial": {
           "code": "D",
-          "note": "布局在Unity中可操作",
+          "note": "Layouts can be manipulated in Unity.",
           "source": "https://arxiv.org/html/2408.09382v1",
-          "anchor": "§3.1–3.3"
+          "anchor": "Section 3.1–3.3"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位专项证据",
+          "note": "No targeted evidence located in the inspected sections.",
           "source": "https://arxiv.org/html/2408.09382v1",
-          "anchor": "§3.1–3.7；§4–5；§6.2"
+          "anchor": "Section 3.1–3.7; Section 4–5; Section 6.2"
         },
         "temporal": {
-          "code": "NR",
-          "note": "所查章节未定位专项证据",
+          "code": "D",
+          "note": "Several layout versions are kept in parallel workspaces that users switch between and copy across within a session. Saving across sessions and retention after leaving and returning are not examined.",
           "source": "https://arxiv.org/html/2408.09382v1",
-          "anchor": "§3.1–3.7；§4–5；§6.2"
+          "anchor": "Section 3.2.2; Figure 2; Sections 3.6.2-3.6.3"
         },
         "control": {
           "code": "E",
@@ -1886,27 +1886,27 @@
         },
         "interaction": {
           "code": "E",
-          "note": "VR指向和对象操作用户研究",
+          "note": "User studies of pointing and object manipulation in VR.",
           "source": "https://arxiv.org/html/2408.09382v1",
-          "anchor": "§4–5"
+          "anchor": "Section 4–5"
         },
         "export": {
           "code": "D",
-          "note": "Unity集成已有家具与生成布局",
+          "note": "Existing furniture and generated layouts integrated in Unity.",
           "source": "https://arxiv.org/html/2408.09382v1",
-          "anchor": "§3.7"
+          "anchor": "Section 3.7"
         },
         "runtime": {
           "code": "NR",
-          "note": "所查章节未定位专项证据",
+          "note": "No targeted evidence located in the inspected sections.",
           "source": "https://arxiv.org/html/2408.09382v1",
-          "anchor": "§3.1–3.7；§4–5；§6.2"
+          "anchor": "Section 3.1–3.7; Section 4–5; Section 6.2"
         },
         "xr": {
           "code": "E",
-          "note": "头显中的两项创作用户研究",
+          "note": "Two headset-based authoring user studies.",
           "source": "https://arxiv.org/html/2408.09382v1",
-          "anchor": "§3.7；§4–5"
+          "anchor": "Section 3.7; Section 4–5"
         }
       },
       "sources": [
@@ -1959,51 +1959,51 @@
       "capabilities": {
         "spatial": {
           "code": "D",
-          "note": "生成三维mesh并在XR中查看",
+          "note": "Three-dimensional meshes generated and viewed in XR.",
           "source": "https://arxiv.org/html/2412.09008v1",
-          "anchor": "§III-C/D"
+          "anchor": "Section III-C/D"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位专项证据",
+          "note": "No targeted evidence located in the inspected sections.",
           "source": "https://arxiv.org/html/2412.09008v1",
-          "anchor": "§III–V"
+          "anchor": "Section III–V"
         },
         "temporal": {
-          "code": "NR",
-          "note": "所查章节未定位专项证据",
+          "code": "C",
+          "note": "The MR use case states that users can save and export their arranged designs. No demonstration, reload test or retention evaluation was located.",
           "source": "https://arxiv.org/html/2412.09008v1",
-          "anchor": "§III–V"
+          "anchor": "Section V-B"
         },
         "control": {
           "code": "D",
-          "note": "相同草图配不同语音的结果展示",
+          "note": "Results shown for the same sketch with different spoken inputs.",
           "source": "https://arxiv.org/html/2412.09008v1",
-          "anchor": "§IV-B"
+          "anchor": "Section IV-B"
         },
         "interaction": {
           "code": "D",
-          "note": "MRTK3缩放/旋转/移动",
+          "note": "Scaling, rotation, and translation through MRTK3.",
           "source": "https://arxiv.org/html/2412.09008v1",
-          "anchor": "§III-D"
+          "anchor": "Section III-D"
         },
         "export": {
           "code": "D",
-          "note": "OBJ经HTTP导入Unity",
+          "note": "OBJ imported into Unity over HTTP.",
           "source": "https://arxiv.org/html/2412.09008v1",
-          "anchor": "§III-D"
+          "anchor": "Section III-D"
         },
         "runtime": {
           "code": "E",
-          "note": "4090：图像均值3.83秒，mesh均值12.39秒",
+          "note": "On a 4090: mean image generation time 3.83 s; mean mesh generation time 12.39 s.",
           "source": "https://arxiv.org/html/2412.09008v1",
-          "anchor": "§IV-A/B"
+          "anchor": "Section IV-A/B"
         },
         "xr": {
           "code": "D",
-          "note": "Quest 3中的VR与MR用例",
+          "note": "VR and MR use cases on Quest 3.",
           "source": "https://arxiv.org/html/2412.09008v1",
-          "anchor": "§IV-A；§V"
+          "anchor": "Section IV-A; Section V"
         }
       },
       "costs": {
@@ -2049,39 +2049,39 @@
       "capabilities": {
         "spatial": {
           "code": "D",
-          "note": "3DGS/mesh组成Unity场景",
+          "note": "Unity scenes composed of 3DGS and meshes.",
           "source": "https://arxiv.org/html/2512.20129v1",
-          "anchor": "§5.2；§5.5"
+          "anchor": "Section 5.2; Section 5.5"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位专项证据",
+          "note": "No targeted evidence located in the inspected sections.",
           "source": "https://arxiv.org/html/2512.20129v1",
-          "anchor": "§5–6；§8"
+          "anchor": "Section 5–6; Section 8"
         },
         "temporal": {
-          "code": "NR",
-          "note": "所查章节未定位专项证据",
+          "code": "D",
+          "note": "In-headset edits are logged as annotated proxies (positions, prompts, previews) and realized by offline processing, whose result replaces the original object. No leave-and-return or reload test; the study records uncertainty about the final scene.",
           "source": "https://arxiv.org/html/2512.20129v1",
-          "anchor": "§5–6；§8"
+          "anchor": "Sections 5.3, 5.4.2, 5.5.1; Figure 4; Section 6.4.2"
         },
         "control": {
           "code": "E",
-          "note": "比较提示与雕刻的控制偏好",
+          "note": "Control preferences compared between prompting and sculpting.",
           "source": "https://arxiv.org/html/2512.20129v1",
-          "anchor": "§6.4.1"
+          "anchor": "Section 6.4.1"
         },
         "interaction": {
           "code": "E",
-          "note": "头显创作任务与访谈",
+          "note": "Headset-based authoring tasks and interviews.",
           "source": "https://arxiv.org/html/2512.20129v1",
-          "anchor": "§6"
+          "anchor": "Section 6"
         },
         "export": {
           "code": "D",
-          "note": "离线结果返回Unity场景",
+          "note": "Offline results returned to the Unity scene.",
           "source": "https://arxiv.org/html/2512.20129v1",
-          "anchor": "§5.4–5.5"
+          "anchor": "Section 5.4–5.5"
         },
         "runtime": {
           "code": "C",
@@ -2091,9 +2091,9 @@
         },
         "xr": {
           "code": "E",
-          "note": "7人Quest 3 PC-link研究",
+          "note": "Study with 7 participants using Quest 3 with PC link.",
           "source": "https://arxiv.org/html/2512.20129v1",
-          "anchor": "§6.1–6.4"
+          "anchor": "Section 6.1–6.4"
         }
       },
       "costs": {
@@ -2122,21 +2122,21 @@
       "capabilities": {
         "spatial": {
           "code": "D",
-          "note": "GLB资产在Unity场景部署",
+          "note": "GLB assets deployed in Unity scenes.",
           "source": "https://arxiv.org/html/2607.03731v1",
-          "anchor": "§3.1.4"
+          "anchor": "Section 3.1.4"
         },
         "stereo": {
           "code": "NR",
-          "note": "所查章节未定位专项证据",
+          "note": "No targeted evidence located in the inspected sections.",
           "source": "https://arxiv.org/html/2607.03731v1",
-          "anchor": "§3–5；§6.5–6.6"
+          "anchor": "Section 3–5; Section 6.5–6.6"
         },
         "temporal": {
           "code": "NR",
-          "note": "所查章节未定位专项证据",
+          "note": "No targeted evidence located in the inspected sections.",
           "source": "https://arxiv.org/html/2607.03731v1",
-          "anchor": "§3–5；§6.5–6.6"
+          "anchor": "Section 3–5; Section 6.5–6.6"
         },
         "control": {
           "code": "D",
@@ -2146,27 +2146,27 @@
         },
         "interaction": {
           "code": "E",
-          "note": "抓取/旋转/缩放遥测",
+          "note": "Telemetry for grabbing, rotation, and scaling.",
           "source": "https://arxiv.org/html/2607.03731v1",
-          "anchor": "§4.4；§5.4"
+          "anchor": "Section 4.4; Section 5.4"
         },
         "export": {
           "code": "D",
-          "note": "GLB运行时加载并加操作组件",
+          "note": "Runtime GLB loading with manipulation components added.",
           "source": "https://arxiv.org/html/2607.03731v1",
-          "anchor": "§3.1.4"
+          "anchor": "Section 3.1.4"
         },
         "runtime": {
           "code": "E",
-          "note": "A6000端点配置扫描；异步队列",
+          "note": "A6000 endpoint configuration sweep; asynchronous queue.",
           "source": "https://arxiv.org/html/2607.03731v1",
-          "anchor": "§3.2；Fig.2"
+          "anchor": "Section 3.2; Figure 2"
         },
         "xr": {
           "code": "E",
           "note": "Desktop web co-design followed by Quest 3 use; design and validation studies assess the specified workflow and generated scene outputs.",
           "source": "https://arxiv.org/html/2607.03731v1",
-          "anchor": "§4.3–4.5"
+          "anchor": "Section 4.3–4.5"
         }
       },
       "sources": [
@@ -2243,7 +2243,7 @@
         },
         "runtime": {
           "code": "NR",
-          "note": "Inference hardware stated; timed XR response not located.",
+          "note": "Inference hardware stated; timed XR response not located. Second pass: computational cost is named as a limitation and the hardware is stated, without any duration or throughput figure.",
           "anchor": "Section5",
           "source": "https://arxiv.org/html/2307.01097v3"
         },
@@ -2414,7 +2414,7 @@
         },
         "temporal": {
           "code": "D",
-          "note": "Short hand-object sequences are demonstrated. Appendix C deliberately uses short tasks to limit long-horizon drift, and Section 6 reports visual degradation after a few seconds. No intervention-departure-return test of retained object state was located; FVD is reported as distribution-level realism, not a persistent-state test.",
+          "note": "Short hand-object sequences are demonstrated. Appendix C deliberately uses short tasks to limit long-horizon drift, and Section 6 reports visual degradation after a few seconds. No intervention-departure-return test of retained object state was located; FVD is reported as distribution-level realism, not a persistent-state test. Second pass: FVD on 5-second clips (offline 14B) and headset task completion (5B) were proposed as temporal evidence; they are retained under realism and interaction respectively.",
           "source": "https://arxiv.org/html/2602.18422v1",
           "anchor": "Section 4 Metrics; Sections 5-6; Appendices C-D"
         },
@@ -2438,7 +2438,7 @@
         },
         "runtime": {
           "code": "C",
-          "note": "Section 5 reports 11 FPS, 1.4 s latency, and 0.002 s added conditioning overhead for the 5B system on one remote H100 with 12-frame chunks. A timing protocol, comparative timing experiment, or repeated-run distribution was not located. These author-reported figures are not an instrumented motion-to-photon result.",
+          "note": "Section 5 reports 11 FPS, 1.4 s latency, and 0.002 s added conditioning overhead for the 5B system on one remote H100 with 12-frame chunks. A timing protocol, comparative timing experiment, or repeated-run distribution was not located. These author-reported figures are not an instrumented motion-to-photon result. Second pass confirmed the same text-only figures (11 FPS, 1.4 s, 0.002 s conditioning overhead) without a table, variance or protocol.",
           "source": "https://arxiv.org/html/2602.18422v1",
           "anchor": "Section 5 (Autoregressive Distillation; Integration with VR System); Appendix D"
         },
@@ -2669,7 +2669,7 @@
         },
         "temporal": {
           "code": "D",
-          "note": "Object-ID/transform updates and prior-asset reuse implemented; no longitudinal retention evaluation.",
+          "note": "Object-ID/transform updates and prior-asset reuse implemented; no longitudinal retention evaluation. Second pass: cross-session validity is claimed for the pre-scanned scene graph; reuse of previously generated assets is an implemented action.",
           "source": "https://arxiv.org/html/2504.21360v2",
           "anchor": "Section 4.3"
         },
@@ -2768,10 +2768,10 @@
           "anchor": "Sections 4.1 and 4.3; Section 5.3 limitations"
         },
         "temporal": {
-          "code": "NR",
-          "note": "The deployed scene workflow is examined for guided experience; no intervention-departure-return or retained-edit test was located. Static source content does not establish session-state persistence.",
+          "code": "NA",
+          "note": "NA for temporal content: the deployed output is a static generated scene explored in VR, without in-headset editing or streaming generation. No revisit or retained-edit test applies.",
           "source": "https://www.mdpi.com/2075-5309/16/16/3319",
-          "anchor": "Sections 4.1 and 4.3; Section 5.3"
+          "anchor": "Sections 4.2.2 and 4.3.4-4.3.5"
         },
         "control": {
           "code": "D",
@@ -2877,10 +2877,10 @@
           "anchor": "Section 4.3.4"
         },
         "runtime": {
-          "code": "NR",
-          "note": "No generation, fixed-content rendering, or input-to-display timing protocol was located in the inspected sections.",
+          "code": "C",
+          "note": "The source claims a large reduction in time and labor relative to manual 3D modeling. No generation time, hardware or timing comparison is reported.",
           "source": "https://www.mdpi.com/2075-5309/16/9/1679",
-          "anchor": "Sections 3.2-3.5 and 4.3.4; discussion"
+          "anchor": "Section 1; Section 5"
         },
         "xr": {
           "code": "E",
@@ -3001,11 +3001,77 @@
     "temporal_applicability": "Name the temporal target before assigning a code: object evolution, ordered-view coherence, revisiting, or retained modification. Static representation does not imply NA when a path or revisit protocol is examined. NA for a standalone static output refers only to temporal content/state generation; persistence relevant to an editing/streaming system but unexamined is NR. Spatial/path entries can index the same observation and are not independent tests."
   },
   "last_targeted_followup_date": "2026-10-22",
-  "supplement_release": "2026-10-23 final narrative-review audit",
+  "supplement_release": "2026-12-09 revision R2",
   "catalogue_counts": {
-    "methods_and_systems": 204,
+    "methods_and_systems": 220,
     "resources": 37,
     "coded_methods_and_systems": 31,
     "cells": 248
+  },
+  "second_pass_recheck": {
+    "date": "2026-11-23",
+    "cells_total": 248,
+    "cells_rechecked": 128,
+    "agreement": 95,
+    "first_pass_nr_cells": 83,
+    "nr_confirmed_by_second_pass": 57,
+    "key_non_nr_cells": 45,
+    "key_cells_agree": 38,
+    "disagreements": 33,
+    "adopted_second_pass": 22,
+    "retained_first_pass": 11,
+    "nr_cells_changed": 19,
+    "nr_cells_after": 64,
+    "code_counts_before": {
+      "D": 60,
+      "NR": 83,
+      "NA": 10,
+      "E": 77,
+      "I": 3,
+      "C": 15
+    },
+    "code_counts_after": {
+      "D": 68,
+      "NR": 64,
+      "NA": 11,
+      "E": 79,
+      "C": 24,
+      "I": 2
+    },
+    "transitions": {
+      "D->E": 1,
+      "I->C": 1,
+      "I->D": 1,
+      "NR->C": 8,
+      "NR->D": 8,
+      "NR->E": 1,
+      "NR->I": 1,
+      "NR->NA": 1
+    },
+    "changed_cells": [
+      "A01:interaction",
+      "A02:interaction",
+      "A03:control",
+      "A03:runtime",
+      "A04:interaction",
+      "A06:interaction",
+      "SCE03:interaction",
+      "SCE05:runtime",
+      "SCE06:export",
+      "D01:export",
+      "D01:xr",
+      "D02:interaction",
+      "D03:export",
+      "D03:runtime",
+      "D04:interaction",
+      "D04:export",
+      "D04:runtime",
+      "X01:temporal",
+      "X02:temporal",
+      "X03:temporal",
+      "X07:temporal",
+      "X08:runtime"
+    ],
+    "scope": "Blinded second-pass re-extraction of all 83 first-pass NR cells and 45 key coded cells from the full primary sources, official project pages and official repositories; AI-assisted; every disagreement resolved against the cited passage. Not an independent human duplicate coding."
   }
 }

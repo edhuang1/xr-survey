@@ -9,7 +9,7 @@
       "affiliation": "School of Computer Science and Digital Technologies, Aston University, Birmingham, B4 7ET, United Kingdom"
     }
   ],
-  "abstract": "Visual generative models create objects, spatial scenes, time-varying 3D content, and action-conditioned observations for extended reality (XR). Using these outputs requires knowing which viewing, editing, and state-changing operations they support, and which system components supply those operations. This critical narrative review catalogues 204 methods and systems and traces generated outputs into specific XR operations. Four comparison axes organize content units, generative mechanisms, representations, and operating stages; common mathematical definitions clarify conditioning and update rules. An evidence map records eight capability dimensions for a purposively selected subset of 31 methods and systems. The synthesis combines these profiles with source-specific quantitative comparisons and deployment studies, identifying the components, configurations, and endpoints supporting capability claims. Building on paradigm-level comparisons, this analysis distinguishes the evidence needed to generate editable structure, preserve an accepted modification, and respond to tracked input. Visual recall and modification retention require different references, while generation throughput and input-to-display latency describe different parts of the response path. Worked task comparisons explain how these distinctions change the choice between prepared geometry with local rendering and continuing observation generation. We derive task-specific selection criteria and propose matched evaluations of binocular viewing, preview replacement, persistent changes, response scheduling, and physical-space alignment. The resulting framework connects model selection to explicit task requirements and identifies the additional tests needed to assess XR use.",
+  "abstract": "Visual generative models create objects, spatial scenes, time-varying 3D content, and action-conditioned observations for extended reality (XR). Putting these outputs to use requires knowing which viewing, editing, and state-changing operations they support and which system components provide them. This critical narrative review catalogues 220 methods and systems and traces generated outputs into specific XR operations. Four comparison axes organize methods by content unit, generative mechanism, representation, and operating stage, while shared mathematical definitions clarify conditioning and update rules. For a purposively selected subset of 31 methods and systems, an evidence map records the evidence type and evaluation target on eight capability dimensions. Combining these profiles with source-specific quantitative comparisons and deployment studies reveals which components, configurations, and measured endpoints back each capability claim. Building on paradigm-level comparisons, this analysis distinguishes the evidence needed to generate editable structure, preserve an accepted modification, and respond to tracked input. Visual recall and modification retention require different references, while generation throughput and input-to-display latency describe different parts of the response path. A worked selection example traces task requirements across candidate configurations and their supporting evidence to reach a justified choice. We derive task-specific selection criteria and propose matched evaluations of binocular viewing, preview replacement, persistent changes, response scheduling, and physical-space alignment. The survey homepage is available at \\urlhttps://edhuang1.github.io/xr-survey/.",
   "keywords": [
     "Visual generative models",
     "Extended reality",
@@ -19,16 +19,16 @@
     "XR evaluation"
   ],
   "review_type": "Critical narrative review",
-  "retrieval_cutoff": "23 October 2026",
-  "release_date": "2026-10-23",
+  "retrieval_cutoff": "23 October 2026 and a targeted revision update on 23 November 2026",
+  "release_date": "2026-12-08",
   "counts": {
-    "methods_and_systems": 204,
+    "methods_and_systems": 220,
     "resources": 37,
     "detailed_evidence_records": 31,
     "evidence_dimensions": 8,
-    "catalogued_papers": 203,
+    "catalogued_papers": 219,
     "by_category": {
-      "assets": 52,
+      "assets": 68,
       "scenes": 49,
       "temporal": 72,
       "xr": 31,
@@ -185,81 +185,73 @@
     },
     {
       "year": 2022,
-      "journal_or_conference": 7,
+      "journal_or_conference": 8,
       "preprint": 1,
-      "total_papers": 8,
+      "total_papers": 9,
       "excluded_blog": 0
     },
     {
       "year": 2023,
-      "journal_or_conference": 25,
+      "journal_or_conference": 27,
       "preprint": 4,
-      "total_papers": 29,
+      "total_papers": 31,
       "excluded_blog": 0
     },
     {
       "year": 2024,
-      "journal_or_conference": 48,
+      "journal_or_conference": 52,
       "preprint": 6,
-      "total_papers": 54,
+      "total_papers": 58,
       "excluded_blog": 0
     },
     {
       "year": 2025,
-      "journal_or_conference": 45,
+      "journal_or_conference": 53,
       "preprint": 9,
-      "total_papers": 54,
+      "total_papers": 62,
       "excluded_blog": 1
     },
     {
       "year": 2026,
-      "journal_or_conference": 25,
+      "journal_or_conference": 26,
       "preprint": 17,
-      "total_papers": 42,
+      "total_papers": 43,
       "excluded_blog": 0
     }
   ],
-  "scope_note": "The catalogue contains 204 methods and systems and 37 resources. A purposively selected subset of 31 methods and systems receives detailed capability coding. Annual paper counts exclude the Genie 3 official blog.",
+  "scope_note": "The catalogue contains 220 methods and systems and 37 resources. A purposively selected subset of 31 methods and systems receives detailed capability coding. Annual paper counts (219 papers) exclude the Genie 3 official blog.",
   "source_files": [
     {
       "path": "manuscript/main.tex",
-      "sha256": "1d0249c82e082c3124208046c26c89eadc4979ca3b722133f6baf435fcdb9c88"
+      "sha256": "d393ec45621e942195b8949584777bbc2563943103a3f3c3e7770c7101978b7a"
     },
     {
       "path": "manuscript/references.bib",
-      "sha256": "415ea64d2e7521b5f73afaaf68f308a327389206c42e44327118f61f492098e2"
+      "sha256": "b33a5e7489f19301cc775a40b907b896350997f84893a97f8b2d29b9d1397804"
     },
     {
       "path": "manuscript/evidence-supplement/catalogue-publication-records.csv",
-      "sha256": "d251d02b84bf587c261921b1c43577b9788761a3c64efe569c0788a81f7a9a1d"
+      "sha256": "0a5671af6c4edd099b2e9d56183a9fb9a85b6305c377a8505008f709bed3817b"
     },
     {
       "path": "manuscript/evidence-supplement/manifest.json",
-      "sha256": "0d132ea08aeffe25df90d3c039c78e3edfbf717e491d61fe8920dc2590c74610"
+      "sha256": "097fab2fe25c038bce2c36815f2a3022e557a145a5279fae3043800f37b65b44"
     },
     {
       "path": "manuscript/evidence-supplement/catalogue-papers-by-year.csv",
-      "sha256": "fcf584c5c12600f23f7222648fda08e079e338b23f3414321425d6eb2ff4a538"
+      "sha256": "fb3e06b3595078ad77d0eadc8d78c4a8489fa4271a39f3bdb02bb54a80a162b8"
     },
     {
-      "path": "manuscript/tables/catalogue-assets.tex",
-      "sha256": "b0ed1eed11834bfdb31315c134794fa0c9e04603df89bf45ebb660a287da09b1"
-    },
-    {
-      "path": "manuscript/tables/catalogue-scenes.tex",
-      "sha256": "923b1d02a84c4731d1b2cb3036b87d5b9ded8538fe23880369a5b05695250c19"
-    },
-    {
-      "path": "manuscript/tables/catalogue-temporal.tex",
-      "sha256": "095dfd0b669b44ec231a1ac01dfd8ed241e59c19b8006de247f6ef727942fcb7"
+      "path": "manuscript/tables/catalogue-methods.tex",
+      "sha256": "c2d58bfb9341bb00e4a2209d7b6073dc766ec5041fd64896dcec645a839d0322"
     },
     {
       "path": "manuscript/tables/catalogue-xr.tex",
-      "sha256": "3ae5582767814584b558c0abe89c2b12f8f77ee1111aa5506ba9556bc0140765"
+      "sha256": "5eb9b48afe82fd434252378b8f5c7b120406829a4e80285fca260e5c2160d5f8"
     },
     {
       "path": "manuscript/tables/catalogue-resources.tex",
-      "sha256": "eea583ac7afe9f83797404eb528ff096f738dd37313664f89e3abc532a4cb787"
+      "sha256": "60a3d1711cc58a467503404f53f4977077878d8f3fe3f24bec41311c28d4763e"
     }
   ]
 }

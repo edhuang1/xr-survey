@@ -62,12 +62,12 @@ for path, page in pages.items():
 catalogue = json.loads((DOCS / "data/catalogue.json").read_text(encoding="utf-8"))
 project = json.loads((DOCS / "data/project.json").read_text(encoding="utf-8"))
 entries = catalogue["entries"]
-expected = {"assets": 52, "scenes": 49, "temporal": 72, "xr": 31, "resources": 37}
+expected = {"assets": 68, "scenes": 49, "temporal": 72, "xr": 31, "resources": 37}
 assert Counter(item["category"] for item in entries) == expected, "Catalogue category counts changed"
-assert len({item["id"] for item in entries}) == len(entries) == 241
+assert len({item["id"] for item in entries}) == len(entries) == 257
 # Holodeck (method B13) and its NoveltyTHOR benchmark (resource R34)
 # are distinct catalogue records supported by the same source paper.
-assert len({item["bibkey"] for item in entries if item["category"] != "resources"}) == 204
+assert len({item["bibkey"] for item in entries if item["category"] != "resources"}) == 220
 duplicates = {key: [item["id"] for item in entries if item["bibkey"] == key]
               for key, count in Counter(item["bibkey"] for item in entries).items() if count > 1}
 assert duplicates == {"Yang2024Holodeck": ["B13", "R34"]}, duplicates

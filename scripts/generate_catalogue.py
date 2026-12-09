@@ -23,15 +23,15 @@ from urllib.parse import urlparse
 
 
 CATEGORIES = [
-    {"id": "assets", "label": "Visual assets", "prefix": "A", "expected": 52,
-     "table": "catalogue-assets.tex", "description": "Visual-asset generation and editing methods."},
-    {"id": "scenes", "label": "Spatial scenes", "prefix": "B", "expected": 49,
-     "table": "catalogue-scenes.tex", "description": "Spatial scene generation and editing methods."},
-    {"id": "temporal", "label": "Temporal content & worlds", "prefix": "C", "expected": 72,
-     "table": "catalogue-temporal.tex", "description": "Video generation, time-varying 3D content, and action-conditioned worlds."},
-    {"id": "xr", "label": "XR systems", "prefix": "X", "expected": 31,
+    {"id": "assets", "label": "Visual assets", "prefix": "A", "row_prefix": "A", "expected": 68,
+     "table": "catalogue-methods.tex", "description": "Visual-asset generation and editing methods."},
+    {"id": "scenes", "label": "Spatial scenes", "prefix": "B", "row_prefix": "B", "expected": 49,
+     "table": "catalogue-methods.tex", "description": "Spatial scene generation and editing methods."},
+    {"id": "temporal", "label": "Temporal content & worlds", "prefix": "C", "row_prefix": "C", "expected": 72,
+     "table": "catalogue-methods.tex", "description": "Video generation, time-varying 3D content, and action-conditioned worlds."},
+    {"id": "xr", "label": "XR systems", "prefix": "X", "row_prefix": "", "expected": 31,
      "table": "catalogue-xr.tex", "description": "XR authoring systems and generated-content presentation methods."},
-    {"id": "resources", "label": "Datasets & benchmarks", "prefix": "R", "expected": 37,
+    {"id": "resources", "label": "Datasets & benchmarks", "prefix": "R", "row_prefix": "", "expected": 37,
      "table": "catalogue-resources.tex", "description": "Datasets, simulators, and evaluation benchmarks used in the review."},
 ]
 
@@ -199,11 +199,12 @@ def read_catalogue(manuscript: Path, bib: dict, publications: dict) -> list[dict
             group_args = macro_args(line, "CatGroup", 2)
             if group_args:
                 group = plain(group_args[1])
-            if not re.match(r"^\d+\s*&", line):
+            m_row = re.match(r"^" + re.escape(category["row_prefix"]) + r"(\d+)\s*&", line)
+            if not m_row:
                 continue
             cells = table_cells(line)
             name, bibkey = macro_args(cells[1], "CatName", 2)
-            number = int(cells[0])
+            number = int(m_row[1])
             count += 1
             if number != count:
                 raise ValueError(f"Non-sequential catalogue row in {path}:{lineno}")
@@ -288,7 +289,8 @@ def build(manuscript: Path, output: Path) -> dict:
     annual_path = manuscript / "evidence-supplement" / "catalogue-papers-by-year.csv"
     with annual_path.open(encoding="utf-8-sig", newline="") as file:
         annual = [{key: int(value) for key, value in row.items()} for row in csv.DictReader(file)]
-    files = [main_path, bibliography_path, ledger_path, manifest_path, annual_path] + [manuscript / "tables" / c["table"] for c in CATEGORIES]
+    table_paths = list(dict.fromkeys(manuscript / "tables" / c["table"] for c in CATEGORIES))
+    files = [main_path, bibliography_path, ledger_path, manifest_path, annual_path] + table_paths
     project = {
         "schema_version": 1,
         "title": plain(macro_args(main, "title")[0]),
@@ -301,7 +303,7 @@ def build(manuscript: Path, output: Path) -> dict:
         "release_date": manifest["release"],
         "counts": {"methods_and_systems": sum(count for category, count in counts.items() if category != "resources"), "resources": counts["resources"], "detailed_evidence_records": manifest["records"], "evidence_dimensions": manifest["cells"] // manifest["records"], "catalogued_papers": sum(row["total_papers"] for row in annual), "by_category": counts},
         "annual_counts": annual,
-        "scope_note": "The catalogue contains 204 methods and systems and 37 resources. A purposively selected subset of 31 methods and systems receives detailed capability coding. Annual paper counts exclude the Genie 3 official blog.",
+        "scope_note": "The catalogue contains 220 methods and systems and 37 resources. A purposively selected subset of 31 methods and systems receives detailed capability coding. Annual paper counts (219 papers) exclude the Genie 3 official blog.",
         "source_files": [{"path": "manuscript/" + str(path.relative_to(manuscript)).replace("\\", "/"), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()} for path in files],
     }
     if project["counts"]["methods_and_systems"] != manifest["catalogue_records"]:

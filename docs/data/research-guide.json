@@ -144,7 +144,7 @@
     {
       "id": "R15",
       "name": "DL3DV-10K",
-      "title": "DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision",
+      "title": "DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-Based 3D Vision",
       "year": 2024,
       "role": "Real scene videos supporting novel-view synthesis and scene representation learning across varied capture conditions.",
       "category": "Scene dataset",
