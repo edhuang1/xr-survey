@@ -28,7 +28,7 @@ python scripts/generate_catalogue.py
 
 This export command requires the manuscript source directory, which is separate from the public website bundle. Contributors can submit source-backed corrections without that workspace; maintainers should reconcile accepted data changes with the manuscript before the next export.
 
-The four method/system domains currently contain 204 entries, and the resource domain contains 37 additional entries. When membership changes, update the associated counts in the website and README together. Publication-year summaries use the formal publication year, or the initial preprint year for preprint-only records. The Genie 3 blog is excluded from the publication-year paper count.
+The four method/system domains currently contain 220 entries, and the resource domain contains 37 additional entries. When membership changes, update the associated counts in the website and README together. Publication-year summaries use the formal publication year, or the initial preprint year for preprint-only records. The Genie 3 blog is excluded from the publication-year paper count.
 
 The [evidence supplement](docs/evidence/README.md) is a separately coded subset. Adding a catalog entry does not add an evidence profile automatically. A new capability claim requires a traceable source, inspected configuration, and supporting locator. Preserve source-reported quantities, units, protocols, and uncertainty; use an explicit missing-value convention when a detail is unreported.
 

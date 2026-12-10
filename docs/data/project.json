@@ -227,7 +227,7 @@
     },
     {
       "path": "manuscript/references.bib",
-      "sha256": "b33a5e7489f19301cc775a40b907b896350997f84893a97f8b2d29b9d1397804"
+      "sha256": "9f4677a6508866bd30c6761ac6f0c1eefdc6583f5c3f51ebb75f54cd18e608cb"
     },
     {
       "path": "manuscript/evidence-supplement/catalogue-publication-records.csv",
@@ -243,15 +243,15 @@
     },
     {
       "path": "manuscript/tables/catalogue-methods.tex",
-      "sha256": "c2d58bfb9341bb00e4a2209d7b6073dc766ec5041fd64896dcec645a839d0322"
+      "sha256": "71e641d456a24aca3b8f60d91293fc4a02a98755445219ad0cd7fa16329e9e08"
     },
     {
       "path": "manuscript/tables/catalogue-xr.tex",
-      "sha256": "5eb9b48afe82fd434252378b8f5c7b120406829a4e80285fca260e5c2160d5f8"
+      "sha256": "c90647e32d1ac98e35b370867f9fc043d1946b84e9a14abaa629ce5e3f0f3922"
     },
     {
       "path": "manuscript/tables/catalogue-resources.tex",
-      "sha256": "60a3d1711cc58a467503404f53f4977077878d8f3fe3f24bec41311c28d4763e"
+      "sha256": "2b340ddad84f483cdebf8c6a9142a5dd44f36221a5678bbd243cdd4097c4e5c5"
     }
   ]
 }
