@@ -262,7 +262,7 @@
           "id": "t_dist",
           "label": "T_dist",
           "direction": "down",
-          "unit": "normalized squared translation distance; not metres",
+          "unit": "normalized squared translation distance; not meters",
           "definition": "||t_gt - t_gen||_2^2 after translation-scale normalization, Eq.(7)."
         }
       ],
@@ -414,7 +414,7 @@
         }
       ],
       "comparability": {
-        "within_group": "One author-run comparison table and one described test suite; short and long blocks have different reference targets and must remain separately labelled.",
+        "within_group": "One author-run comparison table and one described test suite; short and long blocks have different reference targets and must remain separately labeled.",
         "do_not_pool": "Long-term PSNR/SSIM/LPIPS quantify revisit consistency with the initial generated pass, not fidelity to observed ground truth. They cannot be averaged with short-term scores or treated as the same reconstruction metric.",
         "excluded_row": "Ours (w/o Context Forcing) is an ablation and is excluded from the full-method comparison.",
         "configuration_gaps": "The inspected paper names baselines but does not enumerate exact checkpoints, sampling steps, common resizing or per-method compute budgets for every row.",
@@ -632,7 +632,7 @@
     {
       "source": "generated_reality",
       "anchor": "p.7 Tables 1-2",
-      "reason": "These are conditioning-strategy adaptations/ablations of Wan2.2 14B, not full off-the-shelf PlayerOne/PEVA/ReCamMaster/InterDyn model comparisons. Avoid mislabelling the rows as independent model leaderboard entries."
+      "reason": "These are conditioning-strategy adaptations/ablations of Wan2.2 14B, not full off-the-shelf PlayerOne/PEVA/ReCamMaster/InterDyn model comparisons. Avoid mislabeling the rows as independent model leaderboard entries."
     },
     {
       "source": "dg4d",

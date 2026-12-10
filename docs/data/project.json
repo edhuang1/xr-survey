@@ -9,7 +9,7 @@
       "affiliation": "School of Computer Science and Digital Technologies, Aston University, Birmingham, B4 7ET, United Kingdom"
     }
   ],
-  "abstract": "Visual generative models create objects, spatial scenes, time-varying 3D content, and action-conditioned observations for extended reality (XR). Putting these outputs to use requires knowing which viewing, editing, and state-changing operations they support and which system components provide them. This critical narrative review catalogues 220 methods and systems and traces generated outputs into specific XR operations. Four comparison axes organize methods by content unit, generative mechanism, representation, and operating stage, while shared mathematical definitions clarify conditioning and update rules. For a purposively selected subset of 31 methods and systems, an evidence map records the evidence type and evaluation target on eight capability dimensions. Combining these profiles with source-specific quantitative comparisons and deployment studies reveals which components, configurations, and measured endpoints back each capability claim. Building on paradigm-level comparisons, this analysis distinguishes the evidence needed to generate editable structure, preserve an accepted modification, and respond to tracked input. Visual recall and modification retention require different references, while generation throughput and input-to-display latency describe different parts of the response path. A worked selection example traces task requirements across candidate configurations and their supporting evidence to reach a justified choice. We derive task-specific selection criteria and propose matched evaluations of binocular viewing, preview replacement, persistent changes, response scheduling, and physical-space alignment. The survey homepage is available at https://edhuang1.github.io/xr-survey/.",
+  "abstract": "Visual generative models create objects, spatial scenes, time-varying 3D content, and action-conditioned observations for extended reality (XR). Putting these outputs to use requires knowing which viewing, editing, and state-changing operations they support and which system components provide them. This critical narrative review catalogs 220 methods and systems and traces generated outputs into specific XR operations. Four comparison axes organize methods by content unit, generative mechanism, representation, and operating stage, while shared mathematical definitions clarify conditioning and update rules. For a purposively selected subset of 31 methods and systems, an evidence map records the evidence type and evaluation target on eight capability dimensions. Combining these profiles with source-specific quantitative comparisons and deployment studies reveals which components, configurations, and measured endpoints back each capability claim. Building on paradigm-level comparisons, this analysis distinguishes the evidence needed to generate editable structure, preserve an accepted modification, and respond to tracked input. Visual recall and modification retention require different references, while generation throughput and input-to-display latency describe different parts of the response path. A worked selection example traces task requirements across candidate configurations and their supporting evidence to reach a justified choice. We derive task-specific selection criteria and propose matched evaluations of binocular viewing, preview replacement, persistent changes, response scheduling, and physical-space alignment. The survey homepage is available at https://edhuang1.github.io/xr-survey/.",
   "keywords": [
     "Visual generative models",
     "Extended reality",
@@ -20,7 +20,7 @@
   ],
   "review_type": "Critical narrative review",
   "retrieval_cutoff": "23 October 2026 and a targeted revision update on 23 November 2026",
-  "release_date": "2026-12-09",
+  "release_date": "2026-12-10",
   "counts": {
     "methods_and_systems": 220,
     "resources": 37,
@@ -219,11 +219,11 @@
       "excluded_blog": 0
     }
   ],
-  "scope_note": "The catalogue contains 220 methods and systems and 37 resources. A purposively selected subset of 31 methods and systems receives detailed capability coding. Annual paper counts (219 papers) exclude the Genie 3 official blog.",
+  "scope_note": "The catalog contains 220 methods and systems and 37 resources. A purposively selected subset of 31 methods and systems receives detailed capability coding. Annual paper counts (219 papers) exclude the Genie 3 official blog.",
   "source_files": [
     {
       "path": "manuscript/main.tex",
-      "sha256": "4d8cdf816b476b0bbf496f653263f30b0bb6b309892211a501a393191bac9ed5"
+      "sha256": "f0ae71817b442e336a142e973e965886d72e1fdfb74fa0f9a0e088f95ae86bb5"
     },
     {
       "path": "manuscript/references.bib",
@@ -235,7 +235,7 @@
     },
     {
       "path": "manuscript/evidence-supplement/manifest.json",
-      "sha256": "e3dfb8bf1e3f99f4f1e05fa2dd4b41401328caeabffcc762ba1a033cb90aaf58"
+      "sha256": "060fd8f2328482df34ee630da046f30bf99058c03e6be85795f2cdcc10b1cb80"
     },
     {
       "path": "manuscript/evidence-supplement/catalogue-papers-by-year.csv",

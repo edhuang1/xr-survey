@@ -63,10 +63,10 @@ catalogue = json.loads((DOCS / "data/catalogue.json").read_text(encoding="utf-8"
 project = json.loads((DOCS / "data/project.json").read_text(encoding="utf-8"))
 entries = catalogue["entries"]
 expected = {"assets": 68, "scenes": 49, "temporal": 72, "xr": 31, "resources": 37}
-assert Counter(item["category"] for item in entries) == expected, "Catalogue category counts changed"
+assert Counter(item["category"] for item in entries) == expected, "Catalog category counts changed"
 assert len({item["id"] for item in entries}) == len(entries) == 257
 # Holodeck (method B13) and its NoveltyTHOR benchmark (resource R34)
-# are distinct catalogue records supported by the same source paper.
+# are distinct catalog records supported by the same source paper.
 assert len({item["bibkey"] for item in entries if item["category"] != "resources"}) == 220
 duplicates = {key: [item["id"] for item in entries if item["bibkey"] == key]
               for key, count in Counter(item["bibkey"] for item in entries).items() if count > 1}
@@ -261,11 +261,11 @@ for benchmark in guide["benchmarks"]:
         continue
     for key in ("name", "title", "year", "bibkey"):
         if benchmark.get(key) != entry[key]:
-            errors.append(f"Guide benchmark {key} disagrees with catalogue: {benchmark_id}")
+            errors.append(f"Guide benchmark {key} disagrees with catalog: {benchmark_id}")
     if not valid_source_url(benchmark.get("source_link")):
         errors.append(f"Invalid guide benchmark source URL: {benchmark_id}")
     elif benchmark["source_link"] != entry["paper_url"]:
-        errors.append(f"Guide benchmark source disagrees with catalogue: {benchmark_id}")
+        errors.append(f"Guide benchmark source disagrees with catalog: {benchmark_id}")
 
 index = pages[(DOCS / "index.html").resolve()]
 for route in guide["reading_routes"]:
@@ -318,9 +318,9 @@ if errors:
     raise SystemExit("Validation failed:\n- " + "\n- ".join(errors))
 size = sum(p.stat().st_size for p in DOCS.rglob("*") if p.is_file())
 print(f"PASS: {len(pages)} HTML pages; local paths and anchors valid; image alt text present")
-print(f"PASS: {len(entries)} unique catalogue records; category counts {expected}")
+print(f"PASS: {len(entries)} unique catalog records; category counts {expected}")
 print(f"PASS: {len(showcase_ids)} showcase images; paths, alt text, sources, and hashes valid")
 print(f"PASS: {len(video_ids)} videos in four groups; official URLs, metadata, poster dimensions and hashes valid")
-print(f"PASS: {len(benchmark_ids)} guide resources match the catalogue; reading-route anchors valid")
+print(f"PASS: {len(benchmark_ids)} guide resources match the catalog; reading-route anchors valid")
 print(f"PASS: public package {size / 1024 / 1024:.2f} MiB; all files below GitHub size limit")
 print("PASS: one approved public PDF below 5 MB; citation metadata consistent; private manuscript formats excluded")

@@ -11,7 +11,7 @@
 ![Detailed evidence profiles: 31](https://img.shields.io/badge/Evidence_profiles-31-a37535?style=flat-square)
 ![Coverage through 23 October 2026, with a revision update on 23 November 2026](https://img.shields.io/badge/Coverage-23_Oct_2026_%2B_23_Nov_update-555c70?style=flat-square)
 
-[**Project website**](https://edhuang1.github.io/xr-survey/) · [**Read the preprint**](https://www.preprints.org/manuscript/202610.2630) · [**Full catalogue**](https://edhuang1.github.io/xr-survey/#collection) · [**Evidence supplement**](https://edhuang1.github.io/xr-survey/evidence/) · [**Bibliography**](docs/paper/references.bib)
+[**Project website**](https://edhuang1.github.io/xr-survey/) · [**Read the preprint**](https://www.preprints.org/manuscript/202610.2630) · [**Full catalog**](https://edhuang1.github.io/xr-survey/#collection) · [**Evidence supplement**](https://edhuang1.github.io/xr-survey/evidence/) · [**Bibliography**](docs/paper/references.bib)
 
 </div>
 
@@ -19,9 +19,9 @@
 
 Visual generative models create objects, spatial scenes, time-varying 3D content, and action-conditioned observations. This survey follows those outputs into **specific XR operations**: viewing, editing, retaining an accepted change, and responding to tracked input. It connects the representation a model produces to the components and evidence an XR application needs.
 
-This repository accompanies *Visual Generative AI for Extended Reality: A Survey*. It provides a searchable project website, a structured catalogue, source-linked evidence records, and a [public reading copy of the preprint](https://edhuang1.github.io/xr-survey/paper/visual-generative-ai-xr-survey.pdf). Manuscript source files and submission packages remain outside the public repository. Targeted literature retrieval extends through **23 October 2026**, with a revision update on **23 November 2026**.
+This repository accompanies *Visual Generative AI for Extended Reality: A Survey*. It provides a searchable project website, a structured catalog, source-linked evidence records, and a [public reading copy of the preprint](https://edhuang1.github.io/xr-survey/paper/visual-generative-ai-xr-survey.pdf). Manuscript source files and submission packages remain outside the public repository. Targeted literature retrieval extends through **23 October 2026**, with a revision update on **23 November 2026**.
 
-The website opens with eight official video demonstrations, an interactive spatial representation sandbox, and 12 attributed research figures in a single switchable showcase. A searchable catalogue follows. Method taxonomy, review framework, evaluation questions, resources, and citation information expand on demand. Videos load when visible, pause offscreen, and respect reduced-motion preferences. Video files remain on their official project hosts; only credited posters and metadata are stored here.
+The website opens with eight official video demonstrations, an interactive spatial representation sandbox, and 12 attributed research figures in a single switchable showcase. A searchable catalog follows. Method taxonomy, review framework, evaluation questions, resources, and citation information expand on demand. Videos load when visible, pause offscreen, and respect reduced-motion preferences. Video files remain on their official project hosts; only credited posters and metadata are stored here.
 
 The bottom-right visitor counter is transparent until selected (for example, with Ctrl+A). It uses the public [Busuanzi API](https://github.com/soxft/busuanzi/wiki/API) to display `page_uv`, an approximate unique-visitor total based on IP address and User-Agent, starting when enabled. Only the canonical project URL is supplied: search queries and fragments are excluded. The integration sends no cookies, stores no browser identifier, and does not load third-party JavaScript. The provider receives the counting request; its public service has no availability or data-integrity guarantee. Local previews and browsers requesting Do Not Track or Global Privacy Control read the total without incrementing it. If the service is unreachable, selection reveals “Visitors: unavailable”.
 
@@ -40,7 +40,7 @@ The bottom-right visitor counter is transparent until selected (for example, wit
 
 ## At a glance
 
-| Catalogue | Entries | What it covers |
+| Catalog | Entries | What it covers |
 | :--- | ---: | :--- |
 | Visual assets | **68** | Geometry, appearance, multiview generation, materials, parts, mesh structure, articulated objects, and human avatars |
 | Spatial scenes | **49** | Layouts, scene assembly, geometry expansion, panoramas, spatial memory, and editing |
@@ -48,7 +48,7 @@ The bottom-right visitor counter is transparent until selected (for example, wit
 | XR systems | **31** | Spatial authoring, object creation, collaboration, behavior authoring, and presentation |
 | Datasets, simulators, and benchmarks | **37** | Training resources, interactive environments, and evaluation protocols |
 
-The four method and system catalogues contain **220 entries**; the resource catalogue contains **37 additional entries**. The publication-year analysis counts 219 papers after excluding the Genie 3 blog. Counts describe this review's catalogue. The 31 detailed capability profiles form a separately selected subset.
+The four method and system catalogs contain **220 entries**; the resource catalog contains **37 additional entries**. The publication-year analysis counts 219 papers after excluding the Genie 3 blog. Counts describe this review's catalog. The 31 detailed capability profiles form a separately selected subset.
 
 ## Review framework
 
@@ -68,7 +68,7 @@ The framework then follows the output into an operation and the configuration in
 
 ![Taxonomy of representative methods across visual assets, spatial scenes, temporal generation, and XR systems.](docs/assets/taxonomy.png)
 
-The figure is a navigation map. The [full catalogue](docs/data/catalogue.json) contains the complete inventory and its source links.
+The figure is a navigation map. The [full catalog](docs/data/catalogue.json) contains the complete inventory and its source links.
 
 </details>
 
@@ -129,20 +129,20 @@ The figure is a navigation map. The [full catalogue](docs/data/catalogue.json) c
 
 ## Datasets, simulators, and benchmarks
 
-The separate **37-entry resource catalogue** describes the signals and tasks each resource supports. Examples include Objaverse and Objaverse-XL for assets, Habitat and Habitat 2.0 for interactive environments, and WorldScore for world-generation evaluation. Resource scales and benchmark results retain their source-specific units and configurations in the manuscript and catalogue.
+The separate **37-entry resource catalog** describes the signals and tasks each resource supports. Examples include Objaverse and Objaverse-XL for assets, Habitat and Habitat 2.0 for interactive environments, and WorldScore for world-generation evaluation. Resource scales and benchmark results retain their source-specific units and configurations in the manuscript and catalog.
 
-See the [complete structured catalogue](docs/data/catalogue.json) and [reference list](docs/paper/references.bib) for all records and source links.
+See the [complete structured catalog](docs/data/catalogue.json) and [reference list](docs/paper/references.bib) for all records and source links.
 
 ## Evidence and evaluation
 
-The [evidence supplement](docs/evidence/) provides **31 detailed profiles and 248 capability-cell notes**, linked through stable bibliography keys. It includes an evidence matrix, extraction records, a catalogue crosswalk, and source-specific quantitative comparisons.
+The [evidence supplement](docs/evidence/) provides **31 detailed profiles and 248 capability-cell notes**, linked through stable bibliography keys. It includes an evidence matrix, extraction records, a catalog crosswalk, and source-specific quantitative comparisons.
 
 | Resource | Contents |
 | :--- | :--- |
 | [Evidence guide](docs/evidence/README.md) | Scope, coding boundaries, and release details |
 | [Evidence matrix](docs/evidence/evidence-matrix.csv) | Capability codes for the selected methods and systems |
 | [Extraction records](docs/evidence/extraction-records.json) | Source URLs, locators, configurations, and inspection notes |
-| [Catalogue crosswalk](docs/evidence/catalogue-crosswalk.csv) | Mapping between catalogue records and evidence profiles |
+| [Catalog crosswalk](docs/evidence/catalogue-crosswalk.csv) | Mapping between catalog records and evidence profiles |
 | [Quantitative evidence](docs/evidence/quantitative-evidence/) | Reported values with the corresponding source and protocol |
 
 Five proposed matched evaluation designs connect model-level evidence to XR use: **binocular viewing, preview replacement, persistent changes, response scheduling, and physical-space alignment**. The paper explains their reference conditions and measurement endpoints. The survey reports inspected source evidence; it does not rerun the cited experiments.
@@ -165,7 +165,7 @@ Huang, G. (2026). *Visual Generative AI for Extended Reality: A Survey.* Preprin
 
 ## Contributing and local preview
 
-Corrections and source-backed additions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the catalogue fields, evidence expectations, and validation steps.
+Corrections and source-backed additions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the catalog fields, evidence expectations, and validation steps.
 
 The website is a static site with no package installation required. From the repository root:
 

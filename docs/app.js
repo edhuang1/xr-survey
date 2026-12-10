@@ -46,7 +46,7 @@
   }
   function card(e) {
     const fields = Object.entries(e.fields || {}).map(([key, value]) => `<strong>${esc(key.replace(/_/g, " "))}:</strong> ${esc(displayField(key, value))}`).join("<br>");
-    return `<article class="paper-card" data-id="${esc(e.id)}"><div class="paper-card-head"><h3>${external(e.paper_url || e.url, e.name) || esc(e.name)}</h3><span class="paper-year">${esc(e.year)}</span></div><p class="paper-title">${esc(e.title)}</p><div class="paper-meta"><span class="category-tag">${esc(labels[e.category])}</span><span>${esc(e.venue)}</span></div><details><summary>Catalogue details · ${esc(e.id)}</summary><p>${esc(e.description)}</p>${fields ? `<p>${fields}</p>` : ""}<p>Reference key: ${esc(e.bibkey)}</p></details><div class="paper-links">${links(e)}</div></article>`;
+    return `<article class="paper-card" data-id="${esc(e.id)}"><div class="paper-card-head"><h3>${external(e.paper_url || e.url, e.name) || esc(e.name)}</h3><span class="paper-year">${esc(e.year)}</span></div><p class="paper-title">${esc(e.title)}</p><div class="paper-meta"><span class="category-tag">${esc(labels[e.category])}</span><span>${esc(e.venue)}</span></div><details><summary>Catalog details · ${esc(e.id)}</summary><p>${esc(e.description)}</p>${fields ? `<p>${fields}</p>` : ""}<p>Reference key: ${esc(e.bibkey)}</p></details><div class="paper-links">${links(e)}</div></article>`;
   }
   function venue(v) {
     const name = String(v || "");
@@ -101,7 +101,7 @@
     const panel = $("#taxonomy-panel");
     panel.setAttribute("aria-labelledby", `tax-${category}`);
     panel.dataset.domain = category;
-    panel.innerHTML = `<div class="taxonomy-heading"><p>${groups.size} families <span>· Select a method to view its paper</span></p><button type="button" class="taxonomy-original" data-lightbox="assets/taxonomy.png" data-caption="Illustrated taxonomy of 60 representatives. Annual counts summarize 203 catalogue papers, excluding the Genie 3 official blog.">Original figure ↗</button></div><div class="taxonomy-families">${[...groups].map(([name, items], index) => `<article class="family" aria-labelledby="taxonomy-family-${category}-${index}"><div class="family-heading"><span class="family-number" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span><h4 id="taxonomy-family-${category}-${index}">${esc(name)}</h4><span class="family-count" aria-label="${items.length} records">${items.length}</span></div><div class="method-chips">${items.map((e) => `<button type="button" data-method="${esc(e.id)}" title="${esc(e.title)}" aria-label="Browse ${esc(e.name)} in the paper collection">${esc(e.name)}</button>`).join("")}</div></article>`).join("")}</div>`;
+    panel.innerHTML = `<div class="taxonomy-heading"><p>${groups.size} families <span>· Select a method to view its paper</span></p><button type="button" class="taxonomy-original" data-lightbox="assets/taxonomy.png" data-caption="Illustrated taxonomy of 60 representatives. Annual counts summarize 203 catalog papers, excluding the Genie 3 official blog.">Original figure ↗</button></div><div class="taxonomy-families">${[...groups].map(([name, items], index) => `<article class="family" aria-labelledby="taxonomy-family-${category}-${index}"><div class="family-heading"><span class="family-number" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span><h4 id="taxonomy-family-${category}-${index}">${esc(name)}</h4><span class="family-count" aria-label="${items.length} records">${items.length}</span></div><div class="method-chips">${items.map((e) => `<button type="button" data-method="${esc(e.id)}" title="${esc(e.title)}" aria-label="Browse ${esc(e.name)} in the paper collection">${esc(e.name)}</button>`).join("")}</div></article>`).join("")}</div>`;
   }
   $$("[data-taxonomy]").forEach((b) => b.addEventListener("click", () => { if (catalogueReady) renderTaxonomy(b.dataset.taxonomy); }));
   function renderGuide(guide) {
@@ -259,8 +259,8 @@
       [...new Set(state.entries.map((e) => e.year))].filter(Boolean).sort((a, b) => b - a).forEach((year) => { const o = document.createElement("option"); o.value = String(year); o.textContent = String(year); $("#year").append(o); });
       catalogueReady = true; readFilters(); render(); renderTaxonomy("assets");
     } else {
-      $("#result-count").textContent = "Catalogue could not be loaded";
-      $("#paper-list").innerHTML = '<p class="empty-state">Please reload or <a href="data/catalogue.json">download the catalogue</a>.</p>';
+      $("#result-count").textContent = "Catalog could not be loaded";
+      $("#paper-list").innerHTML = '<p class="empty-state">Please reload or <a href="data/catalogue.json">download the catalog</a>.</p>';
       $("#taxonomy-panel").textContent = "Reload the page to explore the taxonomy.";
     }
     if (guide.status === "fulfilled") renderGuide(guide.value);

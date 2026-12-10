@@ -18,7 +18,7 @@ These website images are raster exports of the project's canonical manuscript fi
 - Source: `manuscript/figures/drawio/taxonomy-navigation.pdf`; editable source: `manuscript/figures/drawio/taxonomy-navigation.drawio`.
 - Original manuscript caption: “Taxonomy of 60 representative methods in 20 complementary families. Names link to references; domain and axis labels link to sections. The inset counts 203 catalogued papers by bibliographic year, excluding the Genie 3 blog; 2026 runs through 23 October.”
 - The figure is a review taxonomy, grouping representative methods under assets, spatial scenes, dynamic worlds, and XR systems. Raster website copies do not carry the interactive bibliography and section links provided by the manuscript PDF.
-- Method references are preserved in [the bibliography](../paper/references.bib). The catalogue's publication records and annual counts are included in [the evidence supplement](../evidence/index.html).
+- Method references are preserved in [the bibliography](../paper/references.bib). The catalog's publication records and annual counts are included in [the evidence supplement](../evidence/index.html).
 
 ## Scope and rights
 
@@ -42,7 +42,7 @@ The 12 thumbnails in `examples/` illustrate published model outputs or system pr
 
 The existing provenance records identify the specific SceneScape, 4D-fy, Dreamcrafter, WorldPlay and Generated Reality source editions as [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The gallery retains author, publication, figure and change credits. This does not imply author endorsement or independently establish rights in any third-party material embedded in those papers.
 
-The version-specific TRELLIS and Voyager records link to the arXiv non-exclusive distribution licence. That record does **not** establish a new third-party image reuse licence. No Creative Commons licence is asserted for those excerpts; their source attribution is retained and no additional licence is granted by this website.
+The version-specific TRELLIS and Voyager records link to the arXiv non-exclusive distribution license. That record does **not** establish a new third-party image reuse license. No Creative Commons license is asserted for those excerpts; their source attribution is retained and no additional license is granted by this website.
 
 All gallery images come from already documented source excerpts in the local project. For this website, their complete pixels were converted to WebP at original aspect ratio, without retouching or synthetic content changes. Maximum width is 1280 pixels; the current 12 images are 272–658 pixels wide and were not upscaled. No source paper PDF, review manuscript, or manuscript source file is included in the gallery.
 
@@ -63,7 +63,7 @@ The eight video demonstrations stream directly from the authors' official projec
 
 Posters in `video-posters/` are complete frames extracted at 0.8 seconds, preserving overlays and aspect ratio, resized to at most 960 pixels wide without upscaling, and encoded as WebP. They identify their corresponding videos; they are not additional generated results.
 
-The TRELLIS project states that its materials are for academic and research purposes, excluding commercial exploitation. Dreamcrafter's website declares [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). A code, model, or paper licence is not asserted as a separate video reuse licence; no additional third-party media licence is granted here. All official source and rights notices remain applicable.
+The TRELLIS project states that its materials are for academic and research purposes, excluding commercial exploitation. Dreamcrafter's website declares [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). A code, model, or paper license is not asserted as a separate video reuse license; no additional third-party media license is granted here. All official source and rights notices remain applicable.
 
 All eight selected demonstrations are silent. Dreamcrafter contains an AAC track whose full-clip peak and mean both measured −91 dB; its stream is presented muted, like the clips with no audio track. Visible source annotations and descriptive text accompany the videos.
 

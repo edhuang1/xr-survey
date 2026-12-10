@@ -3001,7 +3001,7 @@
     "temporal_applicability": "Name the temporal target before assigning a code: object evolution, ordered-view coherence, revisiting, or retained modification. Static representation does not imply NA when a path or revisit protocol is examined. NA for a standalone static output refers only to temporal content/state generation; persistence relevant to an editing/streaming system but unexamined is NR. Spatial/path entries can index the same observation and are not independent tests."
   },
   "last_targeted_followup_date": "2026-10-22",
-  "supplement_release": "2026-12-09 revision R2",
+  "supplement_release": "2026-12-10 revision R2",
   "catalogue_counts": {
     "methods_and_systems": 220,
     "resources": 37,

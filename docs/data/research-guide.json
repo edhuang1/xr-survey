@@ -3,7 +3,7 @@
   "title": "A field guide to visual generation for XR",
   "provenance": {
     "updated": "2026-10-23",
-    "basis": "Concise editorial summaries of the review framework, catalogue, and proposed evaluation agenda.",
+    "basis": "Concise editorial summaries of the review framework, catalog, and proposed evaluation agenda.",
     "source_sections": ["Analytical Framework for the Review", "Methods: Assets, Scenes, and Dynamic Worlds", "Data and Evaluation", "XR Systems, Workflows, and Model Selection", "Challenges and Future Directions"],
     "resource_verification": "All six selected resource titles, publication years, and source URLs were checked against their NeurIPS or CVF proceedings records on 23 October 2026."
   },
@@ -211,7 +211,7 @@
       "description": "Begin with an operation, then trace the representation, integration components, and evidence needed to support it.",
       "steps": [
         {"title": "Compare generation routes", "target": "#framework", "description": "Determine what must be prepared and what must respond during use."},
-        {"title": "Shortlist methods and systems", "target": "#collection", "description": "Filter the catalogue by domain, inputs, and publication year."},
+        {"title": "Shortlist methods and systems", "target": "#collection", "description": "Filter the catalog by domain, inputs, and publication year."},
         {"title": "Check the evidence", "target": "#evidence", "description": "Keep demonstrated operations and measured properties tied to their configurations."}
       ]
     },

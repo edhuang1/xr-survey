@@ -1,4 +1,4 @@
-/* A readable catalogue view; the original taxonomy remains available on demand. */
+/* A readable catalog view; the original taxonomy remains available on demand. */
 #taxonomy{--domain-accent:#226c72;--domain-tint:#edf6f5}
 #taxonomy .detail-content{padding-top:5px}
 #taxonomy .taxonomy-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:7px 0 18px}

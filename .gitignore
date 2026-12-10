@@ -39,4 +39,4 @@ node_modules/
 # Public reading copy of the author's published preprint (explicit exception).
 !/docs/paper/visual-generative-ai-xr-survey.pdf
 
-# Website assets and catalogue data in docs/ remain tracked.
+# Website assets and catalog data in docs/ remain tracked.

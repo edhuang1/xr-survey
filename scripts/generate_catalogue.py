@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the public catalogue from the survey's checked-in source material.
+"""Build the public catalog from the survey's checked-in source material.
 
 Standard-library only. Run from any directory:
     python website/scripts/generate_catalogue.py
@@ -207,7 +207,7 @@ def read_catalogue(manuscript: Path, bib: dict, publications: dict) -> list[dict
             number = int(m_row[1])
             count += 1
             if number != count:
-                raise ValueError(f"Non-sequential catalogue row in {path}:{lineno}")
+                raise ValueError(f"Non-sequential catalog row in {path}:{lineno}")
             record = {
                 "id": f"{category['prefix']}{number}", "name": plain(name),
                 "category": category["id"], "category_label": category["label"],
@@ -253,7 +253,7 @@ def read_catalogue(manuscript: Path, bib: dict, publications: dict) -> list[dict
     if method_keys != set(publications):
         raise ValueError(f"Publication ledger mismatch. Tables only: {method_keys - set(publications)}; ledger only: {set(publications) - method_keys}")
     if len({entry["id"] for entry in entries}) != len(entries):
-        raise ValueError("Duplicate catalogue IDs")
+        raise ValueError("Duplicate catalog IDs")
     return entries
 
 
@@ -303,11 +303,11 @@ def build(manuscript: Path, output: Path) -> dict:
         "release_date": manifest["release"],
         "counts": {"methods_and_systems": sum(count for category, count in counts.items() if category != "resources"), "resources": counts["resources"], "detailed_evidence_records": manifest["records"], "evidence_dimensions": manifest["cells"] // manifest["records"], "catalogued_papers": sum(row["total_papers"] for row in annual), "by_category": counts},
         "annual_counts": annual,
-        "scope_note": "The catalogue contains 220 methods and systems and 37 resources. A purposively selected subset of 31 methods and systems receives detailed capability coding. Annual paper counts (219 papers) exclude the Genie 3 official blog.",
+        "scope_note": "The catalog contains 220 methods and systems and 37 resources. A purposively selected subset of 31 methods and systems receives detailed capability coding. Annual paper counts (219 papers) exclude the Genie 3 official blog.",
         "source_files": [{"path": "manuscript/" + str(path.relative_to(manuscript)).replace("\\", "/"), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()} for path in files],
     }
     if project["counts"]["methods_and_systems"] != manifest["catalogue_records"]:
-        raise ValueError("Manifest catalogue count disagrees with source tables")
+        raise ValueError("Manifest catalog count disagrees with source tables")
     # Detect unhandled LaTeX in visible strings before publishing it.
     for entry in entries:
         for name, value in [("name", entry["name"]), ("title", entry["title"]), ("venue", entry["venue"]), ("authors", entry["authors"]), *entry["fields"].items()]:
